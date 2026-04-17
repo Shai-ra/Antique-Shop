@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Customer Dashboard | Mémoire Antique</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Newsreader:ital,wght@0,400;0,500;1,400&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#fbfbe2",
+                        "inverse-primary": "#e9c176",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#e4e4cc",
+                        "inverse-on-surface": "#f2f2d9",
+                        "outline-variant": "#d1c5b4",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "secondary-container": "#fed7d0",
+                        "on-tertiary-container": "#4c3714",
+                        "on-secondary-fixed-variant": "#5b403c",
+                        "secondary": "#745853",
+                        "primary": "#775a19",
+                        "on-primary-fixed-variant": "#5d4201",
+                        "on-primary-container": "#4e3700",
+                        "tertiary-fixed-dim": "#e1c293",
+                        "tertiary-fixed": "#ffdead",
+                        "surface": "#fbfbe2",
+                        "surface-container-high": "#eaead1",
+                        "on-error-container": "#93000a",
+                        "on-secondary-container": "#795c57",
+                        "on-tertiary-fixed-variant": "#59431f",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#725b34",
+                        "primary-fixed-dim": "#e9c176",
+                        "primary-container": "#c5a059",
+                        "tertiary-container": "#bea174",
+                        "on-tertiary-fixed": "#281900",
+                        "error": "#ba1a1a",
+                        "surface-container": "#efefd7",
+                        "primary-fixed": "#ffdea5",
+                        "secondary-fixed-dim": "#e3beb8",
+                        "surface-variant": "#e4e4cc",
+                        "inverse-surface": "#303221",
+                        "background": "#fbfbe2",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#1b1d0e",
+                        "on-secondary-fixed": "#2b1613",
+                        "on-surface-variant": "#4e4639",
+                        "secondary-fixed": "#ffdad4",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#775a19",
+                        "on-background": "#1b1d0e",
+                        "outline": "#7f7667",
+                        "surface-container-low": "#f5f5dc",
+                        "surface-dim": "#dbdcc3",
+                        "on-primary-fixed": "#261900"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Newsreader"],
+                        "label": ["Work Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .serif-italic { font-family: 'Noto Serif', serif; font-style: italic; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container/30">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-stone-900/85 backdrop-blur-xl shadow-xl shadow-stone-950/20 transition-all duration-400">
+<div class="flex justify-between items-center w-full px-12 py-6">
+<div class="text-2xl font-serif text-amber-500 italic tracking-widest">Mémoire Antique</div>
+<div class="hidden md:flex gap-10 font-serif text-lg tracking-tight">
+<a class="text-stone-300 hover:text-amber-200 transition-colors duration-400" href="#">Shop</a>
+<a class="text-stone-300 hover:text-amber-200 transition-colors duration-400" href="#">Categories</a>
+<a class="text-stone-300 hover:text-amber-200 transition-colors duration-400" href="#">Era</a>
+<a class="text-stone-300 hover:text-amber-200 transition-colors duration-400" href="#">About</a>
+</div>
+<div class="flex items-center gap-6 text-amber-500">
+<button class="ease-out duration-400 opacity-90 hover:opacity-100 text-amber-400 border-b border-amber-500/50 pb-1">
+<span class="material-symbols-outlined">person</span>
+</button>
+<button class="ease-out duration-400 opacity-90 hover:opacity-100 text-stone-300 hover:text-amber-200">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-24 min-h-screen px-6 md:px-12 max-w-7xl mx-auto flex flex-col md:flex-row gap-12">
+<!-- Sidebar Navigation -->
+<aside class="w-full md:w-64 space-y-12 shrink-0">
+<div class="space-y-2">
+<h2 class="font-headline text-3xl font-bold tracking-tight text-on-surface">Collector's Panel</h2>
+<p class="font-body italic text-on-surface-variant">Welcome back, Mr. Sterling</p>
+</div>
+<nav class="space-y-4">
+<a class="flex items-center gap-4 py-3 px-4 bg-surface-container-highest rounded-lg text-primary font-medium group transition-all duration-400" href="#">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">history</span>
+<span class="font-label uppercase text-xs tracking-widest">Order History</span>
+</a>
+<a class="flex items-center gap-4 py-3 px-4 text-on-surface-variant hover:bg-surface-container-low rounded-lg group transition-all duration-400" href="#">
+<span class="material-symbols-outlined group-hover:text-primary">bookmark</span>
+<span class="font-label uppercase text-xs tracking-widest">Wishlist</span>
+</a>
+<a class="flex items-center gap-4 py-3 px-4 text-on-surface-variant hover:bg-surface-container-low rounded-lg group transition-all duration-400" href="#">
+<span class="material-symbols-outlined group-hover:text-primary">settings</span>
+<span class="font-label uppercase text-xs tracking-widest">Profile Settings</span>
+</a>
+<div class="pt-8 mt-8 border-t border-outline-variant/20">
+<a class="flex items-center gap-4 py-3 px-4 text-error opacity-80 hover:opacity-100 transition-all" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span class="font-label uppercase text-xs tracking-widest">Sign Out</span>
+</a>
+</div>
+</nav>
+</aside>
+<!-- Content Canvas -->
+<div class="flex-1 space-y-16">
+<!-- Order History Section -->
+<section class="space-y-8" id="order-history">
+<div class="flex justify-between items-baseline border-b border-outline-variant/30 pb-4">
+<h3 class="font-headline text-2xl">Acquisition Record</h3>
+<p class="font-label text-xs uppercase tracking-widest text-outline">3 items curated</p>
+</div>
+<div class="space-y-6">
+<!-- Order Item 1 -->
+<div class="flex flex-col md:flex-row gap-6 p-6 bg-surface-container-lowest shadow-sm rounded-lg hover:shadow-md transition-shadow duration-400 group">
+<div class="w-full md:w-32 h-32 overflow-hidden bg-surface-container-low">
+<img alt="Antique Desk" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up of a dark mahogany Victorian writing desk with intricate wood carvings and brass drawer pulls in soft library lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgiIDZwV2XqRm0fZl3QkZESPghtlDWvPKnS2TcgDkCazxo7w3cixY2KwdsYPKarOESoGDaXeZqBb3obOIxXfCkfIk8gZatT-HoLKU_WZRI6tij7USXbcmqbisDdA5f1Z5pTC-5gv0vgUEBbSyjdDSSwRZ2H0CahaeU33z3yMBWDXXZM_0i5BuAiEwvctXA0ckLSupARzbUL7XeNWxRdYkrMS41vJPtABMCXD8KJjufX49uR8M0RIxBRFSmRIe6MdIV0XH1hPTr1n0"/>
+</div>
+<div class="flex-1 space-y-2">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-headline text-xl text-primary">Victorian Mahogany Bureau</h4>
+<p class="font-label text-xs text-outline uppercase tracking-wider mt-1">Order #MA-92831 • Dec 12, 2023</p>
+</div>
+<span class="bg-primary/10 text-primary text-[10px] font-label font-semibold uppercase tracking-widest px-3 py-1 rounded-full">Delivered</span>
+</div>
+<p class="text-on-surface-variant max-w-md line-clamp-2">Authenticated mahogany with original brass hardware, sourced from a private estate in Berkshire.</p>
+<div class="pt-2 flex gap-4">
+<button class="text-primary font-label text-xs uppercase tracking-widest font-semibold border-b border-transparent hover:border-primary transition-all">View Details</button>
+<button class="text-on-surface-variant font-label text-xs uppercase tracking-widest hover:text-on-surface transition-all">Download Certificate</button>
+</div>
+</div>
+</div>
+<!-- Order Item 2 -->
+<div class="flex flex-col md:flex-row gap-6 p-6 bg-surface-container-low/50 rounded-lg group">
+<div class="w-full md:w-32 h-32 overflow-hidden bg-surface-container-low">
+<img alt="Silver Teapot" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" data-alt="Detail of an 18th century ornate silver teapot with delicate engravings and a slender spout resting on a velvet cloth" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7iOvZLJ_5YKFqNwDrk9PtVlJpuURbHaYOlDzWkUR4PlBdctUQ7HJpe596tRqJLGxmFNxlAl6vM_1rbcwMqw3FtT6kZ81sDbTIASSCA4weESayvW5uTfhqhMkVoiJIT03YpDAcIJarAS_kl2HV6kDmftc22fMtnJPmFAQspC0K2WMrBSn3w3goZU5jDQzYIdKR6YsC-2z8rLuvvHQyCu48e9uXTTSgqSY9NIWM7qwu48l9Y2mWxmeUgwkR9arq5l2V4Tn1So4tjQQ"/>
+</div>
+<div class="flex-1 space-y-2">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-headline text-xl text-primary">Regency Era Silver Tea Service</h4>
+<p class="font-label text-xs text-outline uppercase tracking-wider mt-1">Order #MA-88421 • Aug 24, 2023</p>
+</div>
+<span class="bg-outline-variant/20 text-on-surface-variant text-[10px] font-label font-semibold uppercase tracking-widest px-3 py-1 rounded-full">Archived</span>
+</div>
+<p class="text-on-surface-variant max-w-md line-clamp-2">A complete four-piece set with hallmark certification, circa 1815. Restored to museum standards.</p>
+<div class="pt-2">
+<button class="text-primary font-label text-xs uppercase tracking-widest font-semibold border-b border-transparent hover:border-primary transition-all">Repurchase Inquiry</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Wishlist Section - Asymmetric Grid -->
+<section class="space-y-8" id="wishlist">
+<div class="flex justify-between items-baseline border-b border-outline-variant/30 pb-4">
+<h3 class="font-headline text-2xl">The Wishlist</h3>
+<button class="font-label text-xs uppercase tracking-widest text-primary font-semibold hover:text-on-primary-container transition-all">Add to Curated Search</button>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+<!-- Wishlist Item 1 (Dominant) -->
+<div class="space-y-4 group">
+<div class="relative aspect-[4/5] overflow-hidden bg-surface-container-low shadow-sm">
+<img alt="Greek Bust" class="w-full h-full object-cover grayscale-[0.3] group-hover:grayscale-0 transition-all duration-700" data-alt="Neo-classical marble bust of a figure with soft shadows casting on the chiseled features, placed against a neutral museum-style background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCn2ND7UqJ2f1sCidZ1-V5xpfNqVpvKeTbCnNyY868Z-cZ9bT5uqGqAvmVnKfRkXekYG93iuW0ezg_9hYvaSuTJZjdDX70mHxizCvjD9VKkPOGtk2CTP72Q_Jch17kuyXo3FcqHIt-C2I8pMJImfwE_fkVHC6deWLapWn5E41GmrcN4FvMgvqKFq8kdGJGySuCM5kyS2N7SGcGKquTZYy2rOi0a7D9XbmNK2D3EHvTdtUTvLpG3fhvCojpxLK2spwDGOjZWzahwEDY"/>
+<div class="absolute top-4 right-4">
+<button class="w-10 h-10 rounded-full bg-surface/80 backdrop-blur-md flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between">
+<h5 class="font-headline text-lg">Parian Marble Apollo Bust</h5>
+<span class="font-label text-lg font-medium text-primary">$4,200</span>
+</div>
+<p class="font-label text-xs uppercase tracking-widest text-outline">Louis XIV Influence • Available</p>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 font-label uppercase text-xs tracking-[0.2em] hover:bg-primary-container transition-colors duration-400">Request Information</button>
+</div>
+<!-- Wishlist Item 2 (Standard) -->
+<div class="space-y-12">
+<div class="space-y-4 group">
+<div class="relative aspect-square overflow-hidden bg-surface-container-low shadow-sm">
+<img alt="Pocket Watch" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Exquisite vintage 18k gold pocket watch with exposed gear mechanisms on an ivory face, warm lighting emphasizing the polished metal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9Rl9zOrzN5olnLrXX9u8Npeo68Q3dRWF0a1ZDUqXfvHUS7vT5tTvC3aNw6p8fIPuuG9Egd7juTntF4Ggxv8ZkljNHkEUb6RjFI2r96PwmSnY_2BOWr_wPzcXZUJoaQcOFqH2TO7AjbEz2gw5SacmYuyNg6M9uMGSXJVNRI1D0j-WWIKVodyJXfIhA_17ZW_vFwq0U4hg6mfWz8GXFGK6I-UVFw5iKKruxEwWbwPfzNzaLeEYEh8MAUC_SuS9TTanMndlqA0P2960"/>
+<div class="absolute top-4 right-4">
+<button class="w-10 h-10 rounded-full bg-surface/80 backdrop-blur-md flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between">
+<h5 class="font-headline text-lg">Breguet Gold Pocket Watch</h5>
+<span class="font-label text-lg font-medium text-primary">$12,850</span>
+</div>
+<p class="font-label text-xs uppercase tracking-widest text-outline">Swiss Mastery • Rare Finding</p>
+</div>
+</div>
+<div class="p-8 border border-outline-variant/30 rounded-lg bg-surface-container-low/30 space-y-4">
+<h5 class="font-headline italic text-lg text-primary">Private Collection Alert</h5>
+<p class="text-sm italic leading-relaxed">A set of Louis XVI chairs will be available for auction next week. Would you like a priority notification?</p>
+<button class="font-label text-[10px] uppercase tracking-widest border border-primary text-primary px-6 py-2 hover:bg-primary hover:text-on-primary transition-all">Notify Me</button>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-24 bg-stone-100 dark:bg-stone-950 transition-all 400ms">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 px-12 py-16 max-w-7xl mx-auto">
+<div class="space-y-6">
+<div class="text-xl font-serif text-stone-800 dark:text-stone-200">Mémoire Antique</div>
+<p class="font-serif italic leading-relaxed text-stone-600 dark:text-stone-400">
+                    "Every object has a soul; every soul has a story. We are merely the transient keepers of history's finest moments."
+                </p>
+</div>
+<div class="space-y-4">
+<h6 class="font-label text-xs uppercase tracking-widest font-semibold text-amber-600">Company</h6>
+<nav class="flex flex-col gap-2">
+<a class="text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors" href="#">Provenance</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors" href="#">Shipping</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors" href="#">Privacy</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors" href="#">Terms</a>
+</nav>
+</div>
+<div class="space-y-4">
+<h6 class="font-label text-xs uppercase tracking-widest font-semibold text-amber-600">Concierge</h6>
+<p class="text-stone-600 dark:text-stone-400 font-body text-sm">Mon–Fri: 10:00 AM – 6:00 PM GMT</p>
+<p class="text-stone-600 dark:text-stone-400 font-body text-sm underline underline-offset-4 decoration-amber-500/30">concierge@memoireantique.com</p>
+<div class="pt-4 flex gap-4 text-stone-400">
+<span class="material-symbols-outlined hover:text-amber-600 cursor-pointer transition-colors">language</span>
+<span class="material-symbols-outlined hover:text-amber-600 cursor-pointer transition-colors">mail</span>
+</div>
+</div>
+</div>
+<div class="border-t border-stone-200 dark:border-stone-900 px-12 py-8 max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-xs font-label text-stone-500 uppercase tracking-widest">© 2024 Mémoire Antique. Curators of Timeless Heritage.</p>
+<div class="flex gap-6">
+<a class="text-stone-600 dark:text-stone-400 text-xs font-label hover:text-amber-600" href="#">INSTAGRAM</a>
+<a class="text-stone-600 dark:text-stone-400 text-xs font-label hover:text-amber-600" href="#">ARTSY</a>
+</div>
+</div>
+</footer>
+</body></html>

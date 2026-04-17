@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dashboard | Mémoire Antique</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Newsreader:ital,wght@0,400;0,600;1,400&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-bright": "#fbfbe2",
+                    "inverse-primary": "#e9c176",
+                    "on-error": "#ffffff",
+                    "surface-container-highest": "#e4e4cc",
+                    "inverse-on-surface": "#f2f2d9",
+                    "outline-variant": "#d1c5b4",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "secondary-container": "#fed7d0",
+                    "on-tertiary-container": "#4c3714",
+                    "on-secondary-fixed-variant": "#5b403c",
+                    "secondary": "#745853",
+                    "primary": "#775a19",
+                    "on-primary-fixed-variant": "#5d4201",
+                    "on-primary-container": "#4e3700",
+                    "tertiary-fixed-dim": "#e1c293",
+                    "tertiary-fixed": "#ffdead",
+                    "surface": "#fbfbe2",
+                    "surface-container-high": "#eaead1",
+                    "on-error-container": "#93000a",
+                    "on-secondary-container": "#795c57",
+                    "on-tertiary-fixed-variant": "#59431f",
+                    "on-primary": "#ffffff",
+                    "tertiary": "#725b34",
+                    "primary-fixed-dim": "#e9c176",
+                    "primary-container": "#c5a059",
+                    "tertiary-container": "#bea174",
+                    "on-tertiary-fixed": "#281900",
+                    "error": "#ba1a1a",
+                    "surface-container": "#efefd7",
+                    "primary-fixed": "#ffdea5",
+                    "secondary-fixed-dim": "#e3beb8",
+                    "surface-variant": "#e4e4cc",
+                    "inverse-surface": "#303221",
+                    "background": "#fbfbe2",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface": "#1b1d0e",
+                    "on-secondary-fixed": "#2b1613",
+                    "on-surface-variant": "#4e4639",
+                    "secondary-fixed": "#ffdad4",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#775a19",
+                    "on-background": "#1b1d0e",
+                    "outline": "#7f7667",
+                    "surface-container-low": "#f5f5dc",
+                    "surface-dim": "#dbdcc3",
+                    "on-primary-fixed": "#261900"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Newsreader"],
+                    "label": ["Work Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #fbfbe2;
+        }
+    </style>
+</head>
+<body class="font-body text-on-surface antialiased">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-stone-900/85 backdrop-blur-xl shadow-xl shadow-stone-950/20">
+<nav class="flex justify-between items-center w-full px-12 py-6">
+<div class="flex items-center gap-12">
+<span class="text-2xl font-serif text-amber-500 italic tracking-widest">Mémoire Antique</span>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-serif text-lg tracking-tight text-amber-400 border-b border-amber-500/50 pb-1" href="#">Dashboard</a>
+<a class="font-serif text-lg tracking-tight text-stone-300 hover:text-amber-200 transition-colors duration-400" href="#">Inventory</a>
+<a class="font-serif text-lg tracking-tight text-stone-300 hover:text-amber-200 transition-colors duration-400" href="#">Sales</a>
+<a class="font-serif text-lg tracking-tight text-stone-300 hover:text-amber-200 transition-colors duration-400" href="#">Provenance</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-amber-500 cursor-pointer" data-icon="person">person</span>
+<span class="material-symbols-outlined text-amber-500 cursor-pointer" data-icon="shopping_cart">shopping_cart</span>
+</div>
+</nav>
+</header>
+<main class="pt-32 pb-16 px-6 md:px-12 max-w-[1600px] mx-auto">
+<!-- Header & Stats Overview -->
+<section class="mb-12">
+<h1 class="font-headline text-4xl text-on-surface mb-8 italic">Curatorial Overview</h1>
+<!-- Stats Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<div class="bg-surface-container-low p-8 rounded-lg flex flex-col justify-between h-40">
+<span class="font-label text-xs uppercase tracking-widest text-outline">Total Assets</span>
+<div class="flex items-end justify-between">
+<span class="font-headline text-3xl">1,284</span>
+<span class="text-primary text-sm flex items-center font-label"><span class="material-symbols-outlined text-sm" data-icon="trending_up">trending_up</span> +2.4%</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-lg flex flex-col justify-between h-40">
+<span class="font-label text-xs uppercase tracking-widest text-outline">Active Requests</span>
+<div class="flex items-end justify-between">
+<span class="font-headline text-3xl">42</span>
+<span class="material-symbols-outlined text-primary" data-icon="history_edu">history_edu</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-lg flex flex-col justify-between h-40">
+<span class="font-label text-xs uppercase tracking-widest text-outline">Heritage Revenue</span>
+<div class="flex items-end justify-between">
+<span class="font-headline text-3xl">$142.8k</span>
+<div class="h-12 w-24 bg-gradient-to-t from-primary/20 to-transparent rounded-sm flex items-end gap-1 px-1">
+<div class="w-2 bg-primary/40 h-[40%]"></div>
+<div class="w-2 bg-primary/60 h-[60%]"></div>
+<div class="w-2 bg-primary/80 h-[90%]"></div>
+<div class="w-2 bg-primary h-[75%]"></div>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-highest p-8 rounded-lg border border-primary/10 flex flex-col justify-between h-40">
+<span class="font-label text-xs uppercase tracking-widest text-primary">Status: Operational</span>
+<div class="flex items-end justify-between">
+<span class="font-headline text-3xl italic">Archived</span>
+<span class="material-symbols-outlined text-primary" data-icon="inventory_2">inventory_2</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Workspace Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Inventory Table Section -->
+<div class="lg:col-span-8 space-y-8">
+<div class="bg-surface-container-lowest p-1 rounded-sm shadow-sm">
+<div class="p-6 flex justify-between items-center bg-surface">
+<h2 class="font-headline text-2xl">Current Inventory</h2>
+<div class="flex gap-4">
+<button class="font-label text-sm px-4 py-2 border border-outline-variant text-on-surface-variant flex items-center gap-2 hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="filter_list">filter_list</span> Filter
+                            </button>
+<button class="bg-primary text-on-primary font-label text-sm px-6 py-2 rounded-sm flex items-center gap-2 shadow-md hover:bg-primary-container transition-all">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span> Acquire New Item
+                            </button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low border-b border-outline-variant/30">
+<th class="p-6 font-label text-xs uppercase tracking-widest text-outline">Object</th>
+<th class="p-6 font-label text-xs uppercase tracking-widest text-outline">Era</th>
+<th class="p-6 font-label text-xs uppercase tracking-widest text-outline">Status</th>
+<th class="p-6 font-label text-xs uppercase tracking-widest text-outline">Value</th>
+<th class="p-6 font-label text-xs uppercase tracking-widest text-outline">Action</th>
+</tr>
+</thead>
+<tbody class="bg-surface-bright">
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="p-6 flex items-center gap-4">
+<div class="w-16 h-16 bg-stone-200 overflow-hidden rounded-sm">
+<img class="w-full h-full object-cover" data-alt="Close-up of a renaissance era oil painting showing intricate brushwork and rich earthy pigments on a textured canvas" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFlhs-_R9ag6Aq7CcIT0gvfj7any5c4rveu7UC1lDMQJn_i4hYDgJzHPe_Bu0y5spjyxA3tOSfu9PRJKz6tF0wQhIxBKiKaHPvNjI02f8nlwtnPbbhbf-KoBThQZcM3nqvauYBQZ01kuVNs_OuCQdgavqWg8EiNUY-QyCltkPRguS_tkvAZTKf8TIsblDKm_EgW1jx1ekbWr6XRr1HYXPiPjbrb0mmtIcaJm4t9_1SWIxXGUVXME2ZoUdTXwYo0CdRwXSh-IIJxG4"/>
+</div>
+<div>
+<p class="font-headline text-lg group-hover:text-primary transition-colors">Vénus de Marbre</p>
+<p class="font-label text-xs text-outline">SKU: MA-1729-VG</p>
+</div>
+</td>
+<td class="p-6 font-body italic text-on-surface-variant">Late 18th Century</td>
+<td class="p-6">
+<span class="px-3 py-1 bg-primary/10 text-primary text-xs font-label uppercase tracking-widest">Available</span>
+</td>
+<td class="p-6 font-label font-semibold">$12,400</td>
+<td class="p-6">
+<button class="material-symbols-outlined text-outline hover:text-primary transition-colors" data-icon="more_horiz">more_horiz</button>
+</td>
+</tr>
+<tr class="bg-surface-container-low/30 hover:bg-surface-container-low transition-colors group">
+<td class="p-6 flex items-center gap-4">
+<div class="w-16 h-16 bg-stone-200 overflow-hidden rounded-sm">
+<img class="w-full h-full object-cover" data-alt="Ornate 19th century mahogany writing desk with gold leaf detailing and scattered antique scrolls in a dimly lit study" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbrN3oIkUDcbkBqJMeL4wGzq9sqqvtVSaQblojeDDzXddMq52AdY7bkVuSKS0ekPbZE27-JjuLx6WCnpZL4T2MN1nsNjlcMBVuSNWde6GivHYC0Apy_hKAIkXu7k8ljpJ4vKQOntndPgfxpATCEOaFrO1kcXwaPD2DmsduamDZz5IfJ0l84loiLSaeGh5UtEcoVCvmcien7eOnRCltlG-5bCZ6FF6pf6gxqQxA-UgcnH21_zqTw-tk9nTUgUIn5A7dj8ZpqAR9QnU"/>
+</div>
+<div>
+<p class="font-headline text-lg group-hover:text-primary transition-colors">Mahogany Bureau</p>
+<p class="font-label text-xs text-outline">SKU: MA-1842-MB</p>
+</div>
+</td>
+<td class="p-6 font-body italic text-on-surface-variant">Victorian Era</td>
+<td class="p-6">
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container text-xs font-label uppercase tracking-widest">Reserved</span>
+</td>
+<td class="p-6 font-label font-semibold">$8,950</td>
+<td class="p-6">
+<button class="material-symbols-outlined text-outline hover:text-primary transition-colors" data-icon="more_horiz">more_horiz</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="p-6 flex items-center gap-4">
+<div class="w-16 h-16 bg-stone-200 overflow-hidden rounded-sm">
+<img class="w-full h-full object-cover" data-alt="Exquisite antique pocket watch with exposed brass gears and elegant Roman numerals on a bed of dark velvet" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvg1zKgFJHZvn2NxqTLH1vvW5RJYTUgGwissAoNb_N7EuIppU83CNl04nRE6z1zMwbK6naqCDj1J1pUP5uqaZLLzgvsjZw_r8aFCNYlJfDEb89bqDwlOBgNUBfQmCmI1fMdxw7PZJ_gj0cieL_3Zm4oSUa8LhvmCzgylpnopsX0EKS3wF_qGViUI8gYD2ThSTW1proX2GgvO_TG7Y8aexywDKZJmLEGLSppeRJSn0yxpjXx8FjPiM0_cNBNfGa5Woq4pUHwQ0Qs18"/>
+</div>
+<div>
+<p class="font-headline text-lg group-hover:text-primary transition-colors">Patek Chronograph</p>
+<p class="font-label text-xs text-outline">SKU: MA-1910-PC</p>
+</div>
+</td>
+<td class="p-6 font-body italic text-on-surface-variant">Early 20th Century</td>
+<td class="p-6">
+<span class="px-3 py-1 bg-primary/10 text-primary text-xs font-label uppercase tracking-widest">Available</span>
+</td>
+<td class="p-6 font-label font-semibold">$24,100</td>
+<td class="p-6">
+<button class="material-symbols-outlined text-outline hover:text-primary transition-colors" data-icon="more_horiz">more_horiz</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Recent Orders / Ledger -->
+<div class="bg-surface-container-low p-8">
+<h2 class="font-headline text-2xl mb-6 italic text-on-surface">Auction Ledger</h2>
+<div class="space-y-4">
+<div class="flex items-center justify-between p-4 bg-surface-bright shadow-sm">
+<div class="flex items-center gap-4">
+<div class="bg-primary/5 p-3 rounded-full">
+<span class="material-symbols-outlined text-primary" data-icon="sell">sell</span>
+</div>
+<div>
+<p class="font-headline text-md">Edwardian Tea Set</p>
+<p class="font-label text-xs text-outline">To: Julianne H. • London, UK</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-label text-md font-semibold text-on-surface">$1,450</p>
+<p class="font-label text-[10px] uppercase tracking-tighter text-outline">Dispatched</p>
+</div>
+</div>
+<div class="flex items-center justify-between p-4 bg-surface-bright shadow-sm">
+<div class="flex items-center gap-4">
+<div class="bg-primary/5 p-3 rounded-full">
+<span class="material-symbols-outlined text-primary" data-icon="pending">pending</span>
+</div>
+<div>
+<p class="font-headline text-md">Persian Tapestry (17c)</p>
+<p class="font-label text-xs text-outline">To: Arthur V. • Paris, FR</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-label text-md font-semibold text-on-surface">$32,000</p>
+<p class="font-label text-[10px] uppercase tracking-tighter text-outline">Pending Verification</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Form Sidebar Section -->
+<aside class="lg:col-span-4 space-y-8">
+<div class="bg-surface-container-lowest p-8 shadow-sm border-l-4 border-primary">
+<h3 class="font-headline text-xl mb-6">Curate Asset Details</h3>
+<form class="space-y-6">
+<div>
+<label class="font-label text-xs uppercase tracking-widest text-outline mb-2 block">Item Designation</label>
+<input class="w-full bg-transparent border-b border-outline-variant focus:border-primary transition-colors py-2 font-body text-lg focus:ring-0 focus:outline-none placeholder:italic placeholder:text-outline-variant/50" placeholder="e.g. Baroque Candelabra" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="font-label text-xs uppercase tracking-widest text-outline mb-2 block">Era / Period</label>
+<select class="w-full bg-transparent border-b border-outline-variant focus:border-primary transition-colors py-2 font-body focus:ring-0 focus:outline-none">
+<option>Renaissance</option>
+<option>Baroque</option>
+<option>Victorian</option>
+<option>Art Deco</option>
+<option>Modernist</option>
+</select>
+</div>
+<div>
+<label class="font-label text-xs uppercase tracking-widest text-outline mb-2 block">Valuation (USD)</label>
+<input class="w-full bg-transparent border-b border-outline-variant focus:border-primary transition-colors py-2 font-body focus:ring-0 focus:outline-none" placeholder="0.00" type="number"/>
+</div>
+</div>
+<div>
+<label class="font-label text-xs uppercase tracking-widest text-outline mb-2 block">Provenance &amp; History</label>
+<textarea class="w-full bg-transparent border border-outline-variant/30 focus:border-primary transition-colors p-4 font-body text-md focus:ring-0 focus:outline-none rounded-sm bg-surface-container-low/20" placeholder="Document the item's journey through history..." rows="4"></textarea>
+</div>
+<div>
+<label class="font-label text-xs uppercase tracking-widest text-outline mb-2 block">Visual Record</label>
+<div class="border-2 border-dashed border-outline-variant flex flex-col items-center justify-center p-8 text-outline-variant hover:text-primary hover:border-primary transition-all cursor-pointer rounded-sm">
+<span class="material-symbols-outlined text-4xl mb-2" data-icon="upload_file">upload_file</span>
+<span class="font-label text-xs">Upload High-Res Archive Imagery</span>
+</div>
+</div>
+<div class="flex items-center gap-4 pt-4">
+<button class="flex-1 bg-primary text-on-primary py-3 font-label text-sm uppercase tracking-widest hover:bg-primary-container transition-all shadow-lg" type="submit">Save Record</button>
+<button class="px-6 py-3 border border-outline-variant text-outline hover:bg-surface-container-low transition-colors" type="button">
+<span class="material-symbols-outlined" data-icon="delete">delete</span>
+</button>
+</div>
+</form>
+</div>
+<!-- Heritage Reports -->
+<div class="bg-surface-container p-8 rounded-sm">
+<div class="flex justify-between items-center mb-6">
+<h3 class="font-headline text-xl italic">Heritage Reports</h3>
+<span class="material-symbols-outlined text-primary" data-icon="insights">insights</span>
+</div>
+<div class="space-y-6">
+<div>
+<div class="flex justify-between font-label text-xs uppercase tracking-tighter mb-2">
+<span class="text-on-surface-variant">Market Demand: Statues</span>
+<span class="text-primary">85%</span>
+</div>
+<div class="w-full h-1.5 bg-outline-variant/20 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[85%]"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between font-label text-xs uppercase tracking-tighter mb-2">
+<span class="text-on-surface-variant">Market Demand: Timepieces</span>
+<span class="text-primary">62%</span>
+</div>
+<div class="w-full h-1.5 bg-outline-variant/20 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[62%]"></div>
+</div>
+</div>
+<p class="font-body text-sm text-outline italic leading-relaxed mt-4">
+                            The current quarter shows a 12% increase in interest for European marble works compared to the previous fiscal year.
+                        </p>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-24 bg-stone-100 dark:bg-stone-950">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 px-12 py-16 max-w-7xl mx-auto">
+<div>
+<span class="text-xl font-serif text-stone-800 dark:text-stone-200">Mémoire Antique</span>
+<p class="mt-4 font-serif italic leading-relaxed text-stone-600 dark:text-stone-400">© 2024 Mémoire Antique. Curators of Timeless Heritage. All records are held in private trust.</p>
+</div>
+<div class="flex flex-col gap-2">
+<h4 class="font-label text-xs uppercase tracking-widest text-primary mb-2">Resources</h4>
+<a class="font-serif italic leading-relaxed text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-all 400ms" href="#">Provenance Documentation</a>
+<a class="font-serif italic leading-relaxed text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-all 400ms" href="#">Shipping Manifests</a>
+</div>
+<div class="flex flex-col gap-2">
+<h4 class="font-label text-xs uppercase tracking-widest text-primary mb-2">Compliance</h4>
+<a class="font-serif italic leading-relaxed text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-all 400ms" href="#">Privacy</a>
+<a class="font-serif italic leading-relaxed text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-all 400ms" href="#">Terms &amp; Conduct</a>
+</div>
+</div>
+</footer>
+</body></html>

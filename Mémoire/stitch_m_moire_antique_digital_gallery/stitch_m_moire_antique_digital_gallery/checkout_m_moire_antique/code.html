@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cart &amp; Checkout | Mémoire Antique</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Newsreader:ital,wght@0,400;0,600;1,400&amp;family=Work+Sans:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#fbfbe2",
+                        "inverse-primary": "#e9c176",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#e4e4cc",
+                        "inverse-on-surface": "#f2f2d9",
+                        "outline-variant": "#d1c5b4",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "secondary-container": "#fed7d0",
+                        "on-tertiary-container": "#4c3714",
+                        "on-secondary-fixed-variant": "#5b403c",
+                        "secondary": "#745853",
+                        "primary": "#775a19",
+                        "on-primary-fixed-variant": "#5d4201",
+                        "on-primary-container": "#4e3700",
+                        "tertiary-fixed-dim": "#e1c293",
+                        "tertiary-fixed": "#ffdead",
+                        "surface": "#fbfbe2",
+                        "surface-container-high": "#eaead1",
+                        "on-error-container": "#93000a",
+                        "on-secondary-container": "#795c57",
+                        "on-tertiary-fixed-variant": "#59431f",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#725b34",
+                        "primary-fixed-dim": "#e9c176",
+                        "primary-container": "#c5a059",
+                        "tertiary-container": "#bea174",
+                        "on-tertiary-fixed": "#281900",
+                        "error": "#ba1a1a",
+                        "surface-container": "#efefd7",
+                        "primary-fixed": "#ffdea5",
+                        "secondary-fixed-dim": "#e3beb8",
+                        "surface-variant": "#e4e4cc",
+                        "inverse-surface": "#303221",
+                        "background": "#fbfbe2",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#1b1d0e",
+                        "on-secondary-fixed": "#2b1613",
+                        "on-surface-variant": "#4e4639",
+                        "secondary-fixed": "#ffdad4",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#775a19",
+                        "on-background": "#1b1d0e",
+                        "outline": "#7f7667",
+                        "surface-container-low": "#f5f5dc",
+                        "surface-dim": "#dbdcc3",
+                        "on-primary-fixed": "#261900"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Newsreader"],
+                        "label": ["Work Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body {
+            background-color: #fbfbe2;
+        }
+    </style>
+</head>
+<body class="font-body text-on-surface selection:bg-primary/20">
+<nav class="fixed top-0 w-full z-50 bg-stone-900/85 backdrop-blur-xl shadow-xl shadow-stone-950/20 flex justify-between items-center px-12 py-6">
+<div class="text-2xl font-serif text-amber-500 italic tracking-widest">Mémoire Antique</div>
+<div class="hidden md:flex gap-10 font-serif text-lg tracking-tight">
+<a class="text-stone-300 hover:text-amber-200 transition-colors duration-400 ease-out" href="#">Shop</a>
+<a class="text-stone-300 hover:text-amber-200 transition-colors duration-400 ease-out" href="#">Categories</a>
+<a class="text-stone-300 hover:text-amber-200 transition-colors duration-400 ease-out" href="#">Era</a>
+<a class="text-stone-300 hover:text-amber-200 transition-colors duration-400 ease-out" href="#">About</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="text-stone-300 hover:text-amber-200 transition-colors duration-400">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</button>
+<button class="text-amber-500 border-b border-amber-500/50 pb-1 transition-colors duration-400">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+</button>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-6 md:px-12 max-w-7xl mx-auto">
+<header class="mb-16">
+<h1 class="font-headline text-5xl lg:text-6xl text-on-surface tracking-tight mb-4 italic">Acquisition Portfolio</h1>
+<p class="font-body text-lg text-on-surface-variant max-w-xl italic">Review your selected artifacts and finalize the provenance transfer.</p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+<div class="lg:col-span-8">
+<div class="bg-surface-container-low p-8 mb-12 shadow-sm">
+<h2 class="font-headline text-2xl mb-8 border-b border-outline-variant/30 pb-4">Selected Inventory</h2>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead class="font-label text-xs uppercase tracking-widest text-outline">
+<tr>
+<th class="pb-6">Artifact</th>
+<th class="pb-6">Description</th>
+<th class="pb-6 text-center">Quantity</th>
+<th class="pb-6 text-right">Price</th>
+</tr>
+</thead>
+<tbody class="font-body">
+<tr class="group border-b border-outline-variant/10">
+<td class="py-8 w-32">
+<div class="h-32 w-24 overflow-hidden bg-surface-container-highest">
+<img alt="Antique Gold Pocket Watch" class="w-full h-full object-cover" data-alt="Close-up of an intricate 19th century gold pocket watch with exposed gears on a textured velvet surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiZJ4jFrYmeaub6OvdhTNRs3oLqXjd8O_5MCkndombwD-TngbnbiyuTL_B9ixfQXLnB8zD8RgzlmFPFjGYvpJBfc0p68uY3ZMAe2FuXtyY7DUTS_P4BruzLGkD6vtrXoQwN1bKwxLR7WL0o4YKuUse8wKWLUhWosswPr2wn8Sg1eUTnk4oY51AbjvwBUAstbb0FUo59yuDZACjfVvWGMtdy2TcIV_X0uyBzL-vKoM8TjPdpIScl_8yGFkKxEQDISs1CGh6IAoJNKE"/>
+</div>
+</td>
+<td class="py-8 align-top">
+<h3 class="font-headline text-lg text-primary">1892 Patek Philippe</h3>
+<p class="text-sm text-on-surface-variant mt-1">Open-face pocket watch, 18k yellow gold. Swiss origin.</p>
+<button class="mt-4 font-label text-xs uppercase tracking-widest text-error flex items-center gap-1 hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined text-sm" data-icon="delete">delete</span> Remove
+                                        </button>
+</td>
+<td class="py-8 text-center align-top">
+<div class="inline-flex items-center border border-outline-variant/40 rounded-full px-3 py-1">
+<button class="text-primary hover:text-primary-container"><span class="material-symbols-outlined text-lg" data-icon="remove">remove</span></button>
+<span class="px-4 font-label">01</span>
+<button class="text-primary hover:text-primary-container"><span class="material-symbols-outlined text-lg" data-icon="add">add</span></button>
+</div>
+</td>
+<td class="py-8 text-right align-top">
+<span class="font-headline text-xl">$12,450.00</span>
+</td>
+</tr>
+<tr class="group border-b border-outline-variant/10">
+<td class="py-8 w-32">
+<div class="h-32 w-24 overflow-hidden bg-surface-container-highest">
+<img alt="Victorian Mahogany Inkwell" class="w-full h-full object-cover" data-alt="Elegant Victorian era mahogany and silver inkwell set on a dark wooden desk with soft dramatic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOcc4Qbph8wYhytsNchc3mvEhbbzKJAezJVHQ4yQ9jXvRIvsrgL_u_cPYtWN-dzMr5VH0MpEGA7Wu1X50B-fagrz28B6r4F5OJmmKpo4Pu_H2moW387KXjUjVAATkh3MgDqFgNnfNkOYY_n1oywNyTinvJauqDXirQfHF6eLEMsf8sOvXzBVQOuNnAQk67vnfKLRt2BSs_MN2a7qAUEO6Q2Dm_SETBSaLgxayizelub4K8r9UqaXNLuyHwRC4DKflW3AF8H342yrc"/>
+</div>
+</td>
+<td class="py-8 align-top">
+<h3 class="font-headline text-lg text-primary">Victorian Writing Set</h3>
+<p class="text-sm text-on-surface-variant mt-1">Mahogany and sterling silver inkwell set, circa 1860.</p>
+<button class="mt-4 font-label text-xs uppercase tracking-widest text-error flex items-center gap-1 hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined text-sm" data-icon="delete">delete</span> Remove
+                                        </button>
+</td>
+<td class="py-8 text-center align-top">
+<div class="inline-flex items-center border border-outline-variant/40 rounded-full px-3 py-1">
+<button class="text-primary hover:text-primary-container"><span class="material-symbols-outlined text-lg" data-icon="remove">remove</span></button>
+<span class="px-4 font-label">01</span>
+<button class="text-primary hover:text-primary-container"><span class="material-symbols-outlined text-lg" data-icon="add">add</span></button>
+</div>
+</td>
+<td class="py-8 text-right align-top">
+<span class="font-headline text-xl">$2,800.00</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="space-y-12">
+<section>
+<h2 class="font-headline text-3xl mb-8 italic">Provenance &amp; Shipping</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-6">
+<div>
+<label class="block font-label text-sm text-on-surface-variant mb-2">Recipient Name</label>
+<input class="w-full bg-transparent border-b border-outline-variant focus:border-primary focus:ring-0 py-2 font-body text-lg outline-none transition-all" placeholder="Enter full name" type="text"/>
+</div>
+<div>
+<label class="block font-label text-sm text-on-surface-variant mb-2">Delivery Address</label>
+<input class="w-full bg-transparent border-b border-outline-variant focus:border-primary focus:ring-0 py-2 font-body text-lg outline-none transition-all" placeholder="Street and house number" type="text"/>
+</div>
+</div>
+<div class="space-y-6">
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block font-label text-sm text-on-surface-variant mb-2">City</label>
+<input class="w-full bg-transparent border-b border-outline-variant focus:border-primary focus:ring-0 py-2 font-body text-lg outline-none transition-all" placeholder="City" type="text"/>
+</div>
+<div>
+<label class="block font-label text-sm text-on-surface-variant mb-2">Postal Code</label>
+<input class="w-full bg-transparent border-b border-outline-variant focus:border-primary focus:ring-0 py-2 font-body text-lg outline-none transition-all" placeholder="Zip" type="text"/>
+</div>
+</div>
+<div>
+<label class="block font-label text-sm text-on-surface-variant mb-2">Country</label>
+<select class="w-full bg-transparent border-b border-outline-variant focus:border-primary focus:ring-0 py-2 font-body text-lg outline-none transition-all appearance-none">
+<option>United Kingdom</option>
+<option>United States</option>
+<option>France</option>
+<option>Italy</option>
+</select>
+</div>
+</div>
+</div>
+</section>
+<section>
+<h2 class="font-headline text-3xl mb-8 italic">Settlement</h2>
+<div class="bg-surface-container-low p-8 border border-outline-variant/20">
+<div class="flex flex-col gap-6">
+<label class="flex items-center gap-4 cursor-pointer group">
+<input checked="" class="w-5 h-5 text-primary focus:ring-primary/20 border-outline-variant bg-surface-bright" name="payment" type="radio"/>
+<div class="flex-1">
+<span class="font-headline text-lg block">Wire Transfer</span>
+<span class="font-body text-sm text-on-surface-variant">Secure bank transfer for high-value acquisitions.</span>
+</div>
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="account_balance">account_balance</span>
+</label>
+<div class="h-px bg-outline-variant/30"></div>
+<label class="flex items-center gap-4 cursor-pointer group">
+<input class="w-5 h-5 text-primary focus:ring-primary/20 border-outline-variant bg-surface-bright" name="payment" type="radio"/>
+<div class="flex-1">
+<span class="font-headline text-lg block">Premium Credit Card</span>
+<span class="font-body text-sm text-on-surface-variant">Visa, Mastercard, or American Express.</span>
+</div>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="credit_card">credit_card</span>
+</div>
+</label>
+</div>
+</div>
+</section>
+</div>
+</div>
+<aside class="lg:col-span-4">
+<div class="sticky top-32 space-y-8">
+<div class="bg-surface-container p-8 shadow-sm">
+<h3 class="font-headline text-2xl mb-8 italic">Order Summary</h3>
+<div class="space-y-4 font-body text-lg">
+<div class="flex justify-between text-on-surface-variant">
+<span>Subtotal</span>
+<span>$15,250.00</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span>Insured Shipping</span>
+<span>$120.00</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span>VAT (Est.)</span>
+<span>$3,050.00</span>
+</div>
+<div class="pt-6 mt-6 border-t border-outline-variant/40">
+<div class="flex justify-between items-baseline">
+<span class="font-headline text-2xl">Total</span>
+<span class="font-headline text-3xl text-primary">$18,420.00</span>
+</div>
+</div>
+</div>
+<div class="mt-10">
+<label class="block font-label text-xs uppercase tracking-widest text-on-surface-variant mb-3">Privilege Code</label>
+<div class="flex gap-2">
+<input class="flex-1 bg-surface-container-low border-b border-outline-variant px-4 py-2 font-body outline-none focus:border-primary transition-all" placeholder="Enter code" type="text"/>
+<button class="px-6 py-2 bg-primary text-on-primary font-label text-xs uppercase tracking-widest hover:bg-primary-container transition-colors">Apply</button>
+</div>
+</div>
+<button class="w-full mt-10 py-5 bg-primary text-on-primary font-headline text-xl flex items-center justify-center gap-3 hover:bg-primary-container transition-all duration-300 shadow-lg shadow-primary/10">
+                            Complete Acquisition
+                            <span class="material-symbols-outlined" data-icon="lock">lock</span>
+</button>
+<p class="text-center text-xs text-on-surface-variant mt-6 italic">Secure payment processing via global heritage partners.</p>
+</div>
+<div class="grid grid-cols-1 gap-4">
+<div class="flex items-center gap-4 p-4 bg-surface-container-low border border-outline-variant/10">
+<div class="w-12 h-12 flex items-center justify-center bg-primary/5 rounded-full">
+<span class="material-symbols-outlined text-primary" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<div>
+<h4 class="font-headline text-sm">Certified Authenticity</h4>
+<p class="text-xs text-on-surface-variant font-body">Every artifact is vetted by lead curators.</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 bg-surface-container-low border border-outline-variant/10">
+<div class="w-12 h-12 flex items-center justify-center bg-primary/5 rounded-full">
+<span class="material-symbols-outlined text-primary" data-icon="shield">shield</span>
+</div>
+<div>
+<h4 class="font-headline text-sm">Secure Custody</h4>
+<p class="text-xs text-on-surface-variant font-body">White-glove delivery with full insurance.</p>
+</div>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<footer class="bg-stone-100 dark:bg-stone-950 w-full mt-24">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 px-12 py-16 max-w-7xl mx-auto">
+<div class="space-y-6">
+<div class="text-xl font-serif text-stone-800 dark:text-stone-200">Mémoire Antique</div>
+<p class="font-serif italic leading-relaxed text-stone-600 dark:text-stone-400">
+                    Curators of timeless heritage, dedicated to preserving the stories of human craftsmanship through the ages.
+                </p>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div class="flex flex-col gap-4">
+<span class="font-label text-xs uppercase tracking-widest text-primary">Assistance</span>
+<a class="font-serif italic text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-all 400ms" href="#">Provenance</a>
+<a class="font-serif italic text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-all 400ms" href="#">Shipping</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label text-xs uppercase tracking-widest text-primary">Legal</span>
+<a class="font-serif italic text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-all 400ms" href="#">Privacy</a>
+<a class="font-serif italic text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-all 400ms" href="#">Terms</a>
+</div>
+</div>
+<div class="flex flex-col gap-6 items-start md:items-end">
+<span class="font-label text-xs uppercase tracking-widest text-primary">Newsletter</span>
+<p class="font-serif italic text-sm text-stone-600 dark:text-stone-400 text-left md:text-right">Join our circle for exclusive previews of rare acquisitions.</p>
+<div class="flex border-b border-outline-variant w-full max-w-xs">
+<input class="bg-transparent border-none py-2 text-sm italic font-serif focus:ring-0 flex-1" placeholder="Your email address" type="email"/>
+<button class="text-primary hover:text-primary-container"><span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span></button>
+</div>
+</div>
+</div>
+<div class="px-12 py-8 border-t border-outline-variant/10 text-center font-label text-[10px] uppercase tracking-widest text-stone-400">
+            © 2024 Mémoire Antique. Curators of Timeless Heritage.
+        </div>
+</footer>
+</body></html>

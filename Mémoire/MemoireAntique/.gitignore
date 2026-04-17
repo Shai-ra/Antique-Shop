@@ -1,0 +1,8 @@
+build/
+target/
+tomcat-base/
+tomcat-run/
+*.class
+.classpath
+.project
+.settings/

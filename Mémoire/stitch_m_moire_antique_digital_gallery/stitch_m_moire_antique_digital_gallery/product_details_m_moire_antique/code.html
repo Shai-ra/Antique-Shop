@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Newsreader:ital,wght@0,400;0,600;1,400&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-bright": "#fbfbe2",
+                    "inverse-primary": "#e9c176",
+                    "on-error": "#ffffff",
+                    "surface-container-highest": "#e4e4cc",
+                    "inverse-on-surface": "#f2f2d9",
+                    "outline-variant": "#d1c5b4",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "secondary-container": "#fed7d0",
+                    "on-tertiary-container": "#4c3714",
+                    "on-secondary-fixed-variant": "#5b403c",
+                    "secondary": "#745853",
+                    "primary": "#775a19",
+                    "on-primary-fixed-variant": "#5d4201",
+                    "on-primary-container": "#4e3700",
+                    "tertiary-fixed-dim": "#e1c293",
+                    "tertiary-fixed": "#ffdead",
+                    "surface": "#fbfbe2",
+                    "surface-container-high": "#eaead1",
+                    "on-error-container": "#93000a",
+                    "on-secondary-container": "#795c57",
+                    "on-tertiary-fixed-variant": "#59431f",
+                    "on-primary": "#ffffff",
+                    "tertiary": "#725b34",
+                    "primary-fixed-dim": "#e9c176",
+                    "primary-container": "#c5a059",
+                    "tertiary-container": "#bea174",
+                    "on-tertiary-fixed": "#281900",
+                    "error": "#ba1a1a",
+                    "surface-container": "#efefd7",
+                    "primary-fixed": "#ffdea5",
+                    "secondary-fixed-dim": "#e3beb8",
+                    "surface-variant": "#e4e4cc",
+                    "inverse-surface": "#303221",
+                    "background": "#fbfbe2",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface": "#1b1d0e",
+                    "on-secondary-fixed": "#2b1613",
+                    "on-surface-variant": "#4e4639",
+                    "secondary-fixed": "#ffdad4",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#775a19",
+                    "on-background": "#1b1d0e",
+                    "outline": "#7f7667",
+                    "surface-container-low": "#f5f5dc",
+                    "surface-dim": "#dbdcc3",
+                    "on-primary-fixed": "#261900"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Newsreader"],
+                    "label": ["Work Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #fbfbe2;
+        }
+    </style>
+</head>
+<body class="font-body text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-stone-900/85 backdrop-blur-xl shadow-xl shadow-stone-950/20 flex justify-between items-center px-12 py-6">
+<div class="text-2xl font-serif text-amber-500 italic tracking-widest">Mémoire Antique</div>
+<div class="hidden md:flex gap-10 font-serif text-lg tracking-tight items-center">
+<a class="text-stone-300 hover:text-amber-200 transition-colors duration-400" href="#">Shop</a>
+<a class="text-stone-300 hover:text-amber-200 transition-colors duration-400" href="#">Categories</a>
+<a class="text-stone-300 hover:text-amber-200 transition-colors duration-400" href="#">Era</a>
+<a class="text-stone-300 hover:text-amber-200 transition-colors duration-400" href="#">About</a>
+</div>
+<div class="flex items-center gap-6 text-amber-500">
+<span class="material-symbols-outlined cursor-pointer hover:text-amber-200 transition-colors">person</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-amber-200 transition-colors">shopping_cart</span>
+</div>
+</nav>
+<main class="pt-32 max-w-7xl mx-auto px-6 md:px-12">
+<!-- Breadcrumbs -->
+<nav class="mb-12">
+<ol class="flex gap-2 font-label text-xs uppercase tracking-widest text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="#">Collections</a></li>
+<li>/</li>
+<li><a class="hover:text-primary transition-colors" href="#">Etruscan Artifacts</a></li>
+<li>/</li>
+<li class="text-primary">Terracotta Amphora</li>
+</ol>
+</nav>
+<!-- Product Hero Section -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 mb-24">
+<!-- Image Gallery Cluster (Asymmetric layout) -->
+<div class="lg:col-span-7 flex flex-col md:flex-row gap-6">
+<!-- Thumbnails -->
+<div class="order-2 md:order-1 flex md:flex-col gap-4 overflow-x-auto md:overflow-visible pb-4 md:pb-0">
+<div class="w-20 h-20 flex-shrink-0 cursor-pointer border-b-2 border-primary">
+<img class="w-full h-full object-cover" data-alt="close-up detail of ancient terracotta vessel with intricate geometric patterns and warm earthen tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4DqpV9dWQuZ0T0hFJJ4iAIxcd5dNjdsBxQ5aunQamJJ6hrsed0DR76DrQFZPh0JTuT3Jrh0bRsjrkk-GzeucHjMzrOA-Tk41hZoFJElMb_7HLhKvqTJcD9xuZ2iVWs03FZLdTfWXaZyt3tCkPAC9cVPD2t8txilQPJS4uTL5XDSWrW8BQK4ZihRYtyO_8q5bRSHVHya5mkQSni38e-KkCJzDPxWFNcmyrgdZ0xrNFZH8zV_YofvEBw-4Rpz2Uez6gy0jTaHVTsWw"/>
+</div>
+<div class="w-20 h-20 flex-shrink-0 cursor-pointer opacity-60 hover:opacity-100 transition-opacity">
+<img class="w-full h-full object-cover" data-alt="side profile of a Greek style vase showing the handle craftsmanship against a soft neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0DprV3hp97DgsbSRB3apfqRYutEkoQJy324lqIKoQNlHofmiburKUXoXnX3Gy0WLheJ6evt2V40RrZfxxxYHPtvtvMIUS39CGSZ5u3qevKHxshMUeRUFnxijFOcjMvTgrg2BjZgVfpkAuZvcGEqumkAEAc7WTpk4sKzW2va9LFIhb8TKi7vFD1BNHtObq5f0k87yrthGw4hNP8BH-lya4cZcRJp2rQPgYa_OBIMIAARjhC6W5J9MMBG4FW_Rrxa4tlhA4uyRGxCU"/>
+</div>
+<div class="w-20 h-20 flex-shrink-0 cursor-pointer opacity-60 hover:opacity-100 transition-opacity">
+<img class="w-full h-full object-cover" data-alt="macro texture shot of weathered clay surface with visible mineral deposits and historical patina" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-D4-ylIHNCRMrpfMq6C_cYFPI4UwEsD424XYlb4VYrDUFxjDpIptcozLKtVQfrV6Qx_fGlsXIdhblvT1HiUDC1zRsX-YtKYioy_Vln4XUOTTXgJQEZW3klazaYjGsRzipOdHcfRrMSm5EQJzJ-jrenSGWhFvPPu933XfUxI_uNe8nyCQ8kthxDVp_5muPC_BMxlYFZcJzh0hEyAba87uT4cHn5Y2iT_lJQ_PsiCDnIH9ycmBEtzffU1W1sgyNtt5Dr4K4E5cfGMM"/>
+</div>
+</div>
+<!-- Main Focus Image -->
+<div class="order-1 md:order-2 flex-grow">
+<div class="relative group">
+<div class="absolute inset-0 bg-stone-900/5 pointer-events-none transition-opacity group-hover:opacity-0"></div>
+<img class="w-full aspect-[3/4] object-cover shadow-2xl" data-alt="Full view of a majestic ancient terracotta amphora standing on a museum plinth with dramatic museum lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6vxnJL2Zh5wtt1RNT9fWeXgSqGJwwPxxs3ETjnl4OIH7GlwVSvnHIN9PpJP3f3lzmi-3had0h8f9kalCkkYccuam8eS1SuvsAHgGoLTEySYatH6w34svDS-DUtpAnyVD90R7Oije-pN0cnzY_RqjmxxocriHv33bUxJbmHu1mPbI1zt3CQP6tX7j1oKEq0Wif1x_1JBEDFdkgUfFKbr9L_-7x7cdhYGnqdOU3TXnpd_yq7u0dRYv6Ne0FcMy4QAxt8eS4_JAI1VE"/>
+</div>
+</div>
+</div>
+<!-- Product Information -->
+<div class="lg:col-span-5 flex flex-col">
+<div class="mb-2">
+<span class="font-label text-sm text-primary tracking-widest font-medium">ESTATE COLLECTION</span>
+</div>
+<h1 class="font-headline text-4xl md:text-5xl lg:text-6xl leading-tight mb-4 text-on-surface">Etruscan Terracotta Storage Amphora</h1>
+<div class="flex items-baseline gap-4 mb-8">
+<span class="font-headline text-3xl text-primary-container">$12,450.00</span>
+<span class="font-label text-xs text-on-surface-variant uppercase tracking-widest">Insurance &amp; Shipping Included</span>
+</div>
+<!-- Short Bio -->
+<p class="font-body text-xl italic text-on-surface-variant mb-10 leading-relaxed border-l-2 border-outline-variant pl-6">
+                    A rare ceremonial vessel recovered from the central Tuscan region, exhibiting the transition between late Villanovan and early Orientalizing styles.
+                </p>
+<!-- Key Attributes -->
+<div class="grid grid-cols-2 gap-y-6 gap-x-12 mb-12 py-8 border-y border-outline-variant/30">
+<div>
+<span class="block font-label text-[10px] uppercase tracking-widest text-outline mb-1">ERA</span>
+<span class="font-headline text-lg italic">7th Century B.C.</span>
+</div>
+<div>
+<span class="block font-label text-[10px] uppercase tracking-widest text-outline mb-1">CONDITION</span>
+<span class="font-headline text-lg italic">Museum Quality</span>
+</div>
+<div>
+<span class="block font-label text-[10px] uppercase tracking-widest text-outline mb-1">CATEGORY</span>
+<span class="font-headline text-lg italic">Ceramics</span>
+</div>
+<div>
+<span class="block font-label text-[10px] uppercase tracking-widest text-outline mb-1">ORIGIN</span>
+<span class="font-headline text-lg italic">Etruria, Italy</span>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex flex-col gap-4 mt-auto">
+<button class="w-full bg-primary text-on-primary py-5 px-8 font-label text-sm font-medium tracking-[0.2em] uppercase rounded-md transition-all duration-300 hover:bg-primary-container shadow-lg shadow-primary/20 flex items-center justify-center gap-3">
+<span class="material-symbols-outlined text-lg">shopping_bag</span>
+                        Add to Private Collection
+                    </button>
+<button class="w-full border border-outline-variant text-primary py-5 px-8 font-label text-sm font-medium tracking-[0.2em] uppercase rounded-md transition-all duration-300 hover:bg-surface-container-low flex items-center justify-center gap-3">
+<span class="material-symbols-outlined text-lg">favorite</span>
+                        Wishlist
+                    </button>
+</div>
+</div>
+</div>
+<!-- Details & Provenance Section -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 lg:gap-24 py-24 border-t border-outline-variant/20">
+<div class="md:col-span-4">
+<h2 class="font-headline text-3xl mb-6">Historical Provenance</h2>
+<div class="space-y-4 font-label text-xs uppercase tracking-widest text-primary font-semibold">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-sm">verified</span>
+                        Certificate of Authenticity
+                    </div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-sm">history_edu</span>
+                        UNESCO Treaty Compliant
+                    </div>
+</div>
+</div>
+<div class="md:col-span-8">
+<div class="font-body text-lg text-on-surface-variant leading-loose space-y-8">
+<p>
+                        The body of this amphora is characterized by its wide ovoid shape and narrow neck, typical of the storage vessels used by Etruscan nobility. The handles are delicately fluted, suggesting this piece was intended for use in high-status symposia or as a funerary offering within a monumental tomb.
+                    </p>
+<p>
+                        Discovered in 1924 as part of the private collection of Count Alessandro Rossi, this vessel has remained within private hands for nearly a century. Its preservation is remarkable, showing only minimal weathering on the rim consistent with its age. The dark slip indicates an Impasto technique refined before the advent of Bucchero ware.
+                    </p>
+</div>
+<!-- Technical Table -->
+<div class="mt-16 bg-surface-container-lowest p-8 md:p-12 shadow-sm rounded-lg">
+<h3 class="font-headline text-xl mb-8">Technical Specifications</h3>
+<div class="space-y-6">
+<div class="flex justify-between border-b border-outline-variant/10 pb-4">
+<span class="font-label text-sm uppercase tracking-wider text-outline">Reference Number</span>
+<span class="font-body italic text-lg">ETR-702-MC</span>
+</div>
+<div class="flex justify-between border-b border-outline-variant/10 pb-4">
+<span class="font-label text-sm uppercase tracking-wider text-outline">Material</span>
+<span class="font-body italic text-lg">Fired Impasto Clay</span>
+</div>
+<div class="flex justify-between border-b border-outline-variant/10 pb-4">
+<span class="font-label text-sm uppercase tracking-wider text-outline">Dimensions</span>
+<span class="font-body italic text-lg">H: 42.5cm x W: 28cm</span>
+</div>
+<div class="flex justify-between border-b border-outline-variant/10 pb-4">
+<span class="font-label text-sm uppercase tracking-wider text-outline">Weight</span>
+<span class="font-body italic text-lg">3.4 kg</span>
+</div>
+<div class="flex justify-between">
+<span class="font-label text-sm uppercase tracking-wider text-outline">Documentation</span>
+<span class="font-body italic text-lg">Digital Archive &amp; Physical Deed</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Related Items Section -->
+<section class="py-24 border-t border-outline-variant/20">
+<div class="flex justify-between items-end mb-12">
+<div>
+<span class="font-label text-xs uppercase tracking-widest text-primary mb-2 block">Curated Pairings</span>
+<h2 class="font-headline text-4xl">Other Artifacts from the Era</h2>
+</div>
+<a class="font-label text-xs uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors border-b border-outline-variant pb-1" href="#">View Collection</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Related Item 1 -->
+<div class="group">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container mb-6">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="ancient bronze mirror with verdigris patina and engraved figures on a clean light background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzSWkeLA3lBEOKpEMHS-4eE9mCNxHBXV3U6TKVW9yzTDQPjXHqDm1v5mILRy2W0NSn-_HipSwf3Zbv8d5ucXYBoA0CaDUaHIlOH-uZ9edCXmO6PIlCx41MM9ZSD3nBQwvW6e551EnbdXtQL5LiENJhy17Yvv8lUOyddJC_HTX1e4OqZmNmrRIixn9hIf1qk1c1JgkYWE5rckKkjyIQ153A_8lNvqdnuW92rILZ7r2Gs1j1GLflhIFQJ6HXtrUTk_kZv2bfx3w9uGM"/>
+</div>
+<span class="font-label text-[10px] uppercase tracking-[0.2em] text-outline mb-2 block">BRONZE WORK</span>
+<h3 class="font-headline text-xl mb-2">Etruscan Engraved Mirror</h3>
+<p class="font-headline text-primary-container">$8,200.00</p>
+</div>
+<!-- Related Item 2 -->
+<div class="group">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container mb-6">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="collection of ancient greek silver coins with sharp relief of deities and mythological creatures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZlinTtP5h0jqz08YoB1PlHbRyISt8q61QRID6Ku7CLMxhzI4QV2afXGMff49LzrQaspChdaKQrZyHZrZdHyjoiP0AAvqScuKe423co8rNn5KeC_i72m3w9QDOWdoEWz4iFjMdvWH4tiXMGpKpfFkQ3CFHVVZlYviU93Mc6wJRCFvkdLkiBbqTPsGBmqjbC6GIohBh2hy2pY3M_sw3eN5CcKGiVlpVcOiGbIoAgaJ_O7NtIPvs2FpDnDdkdiWLpmzjRjdT-Ueg8JE"/>
+</div>
+<span class="font-label text-[10px] uppercase tracking-[0.2em] text-outline mb-2 block">NUMISMATICS</span>
+<h3 class="font-headline text-xl mb-2">Didrachm Coin Set</h3>
+<p class="font-headline text-primary-container">$4,500.00</p>
+</div>
+<!-- Related Item 3 -->
+<div class="group">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container mb-6">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="fragment of an ancient roman mosaic showing intricate floral motifs in muted marble tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuPBXyUdpmUK_meknXE3OepiI4wk9mB5LB_daJiwO1sWIiWKs_WNw9SwOaMtsF-v7XBOj5cgMsZWYcUOPd2diyaA-UYeX6GHps9DFUEIWqE_miWli0He5rgKB1wLxMdnE7ON7TahUICHpKgeoqFJcCtHDaazb__hFv5F2sY0lzMC3_X7XwFjZY2haRgricktHYMLXHqXvKDAikMAau84GESiN1V2TH7dl96UYXwe2vnyD0P_zqBeUPLtHBnVRo4bBbGsWTNArKVcI"/>
+</div>
+<span class="font-label text-[10px] uppercase tracking-[0.2em] text-outline mb-2 block">MOSAIC</span>
+<h3 class="font-headline text-xl mb-2">Roman Floor Fragment</h3>
+<p class="font-headline text-primary-container">$15,800.00</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-24 bg-stone-100 dark:bg-stone-950">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 px-12 py-16 max-w-7xl mx-auto">
+<div>
+<div class="text-xl font-serif text-stone-800 dark:text-stone-200 mb-6">Mémoire Antique</div>
+<p class="font-serif italic leading-relaxed text-stone-600 dark:text-stone-400">
+                    Dedicated to the preservation and curation of human heritage. Every piece in our collection is vetted for historical significance and provenance.
+                </p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label text-xs uppercase tracking-widest text-amber-600 font-bold mb-2">Navigation</h4>
+<a class="text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-all font-serif italic" href="#">Provenance</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-all font-serif italic" href="#">Shipping</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-all font-serif italic" href="#">Privacy</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-all font-serif italic" href="#">Terms</a>
+</div>
+<div>
+<h4 class="font-label text-xs uppercase tracking-widest text-amber-600 font-bold mb-6">Newsletter</h4>
+<p class="font-serif italic text-stone-600 dark:text-stone-400 mb-4">Join our inner circle for early access to private acquisitions.</p>
+<div class="flex border-b border-outline-variant pb-2">
+<input class="bg-transparent border-none focus:ring-0 w-full text-sm font-label italic" placeholder="Your email address" type="email"/>
+<button class="text-amber-600 hover:text-amber-700">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="text-center pb-8 font-serif italic text-sm text-stone-500">
+            © 2024 Mémoire Antique. Curators of Timeless Heritage.
+        </div>
+</footer>
+</body></html>

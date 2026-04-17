@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mémoire Antique | Curators of Timeless Heritage</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Newsreader:ital,wght@0,400;0,600;1,400&amp;family=Work+Sans:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-bright": "#fbfbe2",
+                    "inverse-primary": "#e9c176",
+                    "on-error": "#ffffff",
+                    "surface-container-highest": "#e4e4cc",
+                    "inverse-on-surface": "#f2f2d9",
+                    "outline-variant": "#d1c5b4",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "secondary-container": "#fed7d0",
+                    "on-tertiary-container": "#4c3714",
+                    "on-secondary-fixed-variant": "#5b403c",
+                    "secondary": "#745853",
+                    "primary": "#775a19",
+                    "on-primary-fixed-variant": "#5d4201",
+                    "on-primary-container": "#4e3700",
+                    "tertiary-fixed-dim": "#e1c293",
+                    "tertiary-fixed": "#ffdead",
+                    "surface": "#fbfbe2",
+                    "surface-container-high": "#eaead1",
+                    "on-error-container": "#93000a",
+                    "on-secondary-container": "#795c57",
+                    "on-tertiary-fixed-variant": "#59431f",
+                    "on-primary": "#ffffff",
+                    "tertiary": "#725b34",
+                    "primary-fixed-dim": "#e9c176",
+                    "primary-container": "#c5a059",
+                    "tertiary-container": "#bea174",
+                    "on-tertiary-fixed": "#281900",
+                    "error": "#ba1a1a",
+                    "surface-container": "#efefd7",
+                    "primary-fixed": "#ffdea5",
+                    "secondary-fixed-dim": "#e3beb8",
+                    "surface-variant": "#e4e4cc",
+                    "inverse-surface": "#303221",
+                    "background": "#fbfbe2",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface": "#1b1d0e",
+                    "on-secondary-fixed": "#2b1613",
+                    "on-surface-variant": "#4e4639",
+                    "secondary-fixed": "#ffdad4",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#775a19",
+                    "on-background": "#1b1d0e",
+                    "outline": "#7f7667",
+                    "surface-container-low": "#f5f5dc",
+                    "surface-dim": "#dbdcc3",
+                    "on-primary-fixed": "#261900"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Newsreader"],
+                    "label": ["Work Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { background-color: #fbfbe2; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(27, 29, 14, 0.4), rgba(27, 29, 14, 0.8));
+        }
+    </style>
+</head>
+<body class="font-body text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-stone-900/85 backdrop-blur-xl shadow-xl shadow-stone-950/20">
+<div class="flex justify-between items-center w-full px-12 py-6">
+<div class="text-2xl font-serif text-amber-500 italic tracking-widest uppercase">Mémoire Antique</div>
+<div class="hidden md:flex items-center gap-10 font-serif text-lg tracking-tight">
+<a class="text-amber-400 border-b border-amber-500/50 pb-1 hover:text-amber-200 transition-colors duration-400 ease-out opacity-90 hover:opacity-100" href="#">Shop</a>
+<a class="text-stone-300 hover:text-amber-200 transition-colors duration-400 ease-out opacity-90 hover:opacity-100" href="#">Categories</a>
+<a class="text-stone-300 hover:text-amber-200 transition-colors duration-400 ease-out opacity-90 hover:opacity-100" href="#">Era</a>
+<a class="text-stone-300 hover:text-amber-200 transition-colors duration-400 ease-out opacity-90 hover:opacity-100" href="#">About</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="text-amber-500 hover:text-amber-200 transition-colors duration-400 ease-out opacity-90 hover:opacity-100">
+<span class="material-symbols-outlined">person</span>
+</button>
+<button class="text-amber-500 hover:text-amber-200 transition-colors duration-400 ease-out opacity-90 hover:opacity-100">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative h-screen flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1618331835717-801e976710b2?q=80&amp;w=2000')] bg-cover bg-center" data-alt="Atmospheric interior of a luxury antique shop with dark wood shelves, warm glowing lamps, and ornate golden mirrors reflecting soft light"></div>
+<div class="absolute inset-0 hero-gradient"></div>
+<div class="relative z-10 text-center px-4 max-w-5xl mx-auto">
+<h1 class="font-headline text-5xl md:text-8xl text-surface-bright mb-8 leading-tight tracking-tight">Preserving History, <br/><span class="italic font-normal">One Piece at a Time</span></h1>
+<p class="font-body text-xl md:text-2xl text-surface-container mb-12 max-w-2xl mx-auto italic">A curated collection of artifacts, furniture, and stories from eras past.</p>
+<button class="bg-primary text-on-primary px-10 py-4 rounded-md font-label text-sm uppercase tracking-widest hover:bg-primary-container transition-all duration-400 shadow-lg shadow-black/20">
+                Explore Collection
+            </button>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2">
+<span class="font-label text-[10px] uppercase tracking-[0.3em] text-surface-variant">Scroll to Discover</span>
+<div class="w-px h-12 bg-primary"></div>
+</div>
+</header>
+<main class="mt-24 space-y-32">
+<!-- Shop by Category (Asymmetric Layout) -->
+<section class="max-w-7xl mx-auto px-6 md:px-12">
+<div class="flex flex-col md:flex-row justify-between items-baseline mb-16 gap-4">
+<h2 class="font-headline text-4xl md:text-5xl text-on-surface">Browse the Archives</h2>
+<div class="h-px flex-grow mx-8 bg-outline-variant/30 hidden md:block"></div>
+<p class="font-label text-xs uppercase tracking-widest text-primary">By Category</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 h-[800px] md:h-[600px]">
+<div class="md:col-span-4 relative group overflow-hidden bg-surface-container-low rounded-lg shadow-sm">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Magnificent 18th century carved mahogany writing desk in a sunlit library study" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIwKg6OacoD9g-Nibw3hS5fscfPRoQTbbhgDrzVtHNES66_zvRsqM6sKCM3T8abjH0_6oLNvmXCPRCm7xbsA3uEQEksc_eU852bznFu2GTEXIbewcr1arp0RRTh7Q1WsrW2cHgtgtcHVkUufbtL7bVqgaXtZggVBwWm0-T7aS4mZG3v9dLfGfmjM84qe5HaUcBh66oER9gmjINowXgNvXJ6sK9mAIaMspsKQc60NwX5zUX7NEj9_Rdedp6v29hViSfPO2zNHbJvrk"/>
+<div class="absolute inset-0 bg-stone-900/20 flex flex-col justify-end p-8">
+<span class="material-symbols-outlined text-primary text-4xl mb-2">chair</span>
+<h3 class="font-headline text-2xl text-white">Furniture</h3>
+</div>
+</div>
+<div class="md:col-span-8 grid grid-cols-2 gap-8">
+<div class="relative group overflow-hidden bg-surface-container-low rounded-lg shadow-sm">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Intricate Art Deco diamond and emerald pendant resting on vintage silk fabric" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCh-WUMWByV_63ni8z8EDfTeCPnDtLEFOPUmlpMfuWXb4rHXOFqi9RsZgNbNiN-YzzFjWE6JVm998fPoiU_IfEsDGUV7ovIDRButkfv3cLH0g6yInUvygAJk_Hs7OBZB07CZj-NhOuPCBnajM8q9klBpaG5guM47mpBHBN8gj1DjD90CE7qzkrKWIODlW55IvUwOuEKXRpkbyEBPojYZVvba0eCe7CEaWoxO6ps6bkcIqeFu8kxbewfiHWzYaBKDsG4kFBkDQ6zSJw"/>
+<div class="absolute inset-0 bg-stone-900/20 flex flex-col justify-end p-6">
+<span class="material-symbols-outlined text-primary text-3xl mb-2">diamond</span>
+<h3 class="font-headline text-xl text-white">Jewellery</h3>
+</div>
+</div>
+<div class="relative group overflow-hidden bg-surface-container-low rounded-lg shadow-sm">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Hand-painted Victorian era ceramic tea set with delicate floral motifs and gold gilding" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-feMqUKR8-4vrYaLJblsVMDBJ45gXqeS7ZiXKz-cUyRiiZd_jALorMrvVNPtRcLpV4gwuBg6zy0VLsRrTt6zL14728ytp7-1yu4hQQCcH0tUmR6tdzrbINhGLfBxOsNvvXDhSDXKsss3f1KZBuvv1sw5xxxQ7Ha1W_sT1V673sumOatncSl6W-od84NOnXjCCgrPBR4zbaFmn2QvFAaVci_WGR1GiRgqa3eXjf8FHuRV98udFogNwr33Qq3gHquDqM7YXRbUKbaY"/>
+<div class="absolute inset-0 bg-stone-900/20 flex flex-col justify-end p-6">
+<span class="material-symbols-outlined text-primary text-3xl mb-2">local_cafe</span>
+<h3 class="font-headline text-xl text-white">Ceramics</h3>
+</div>
+</div>
+<div class="relative group overflow-hidden bg-surface-container-low rounded-lg shadow-sm">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Framed original 19th-century oil painting showing a misty landscape in a heavy gilded frame" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYRYJAWKSHVcMkZJOQw7c_2-WsbGSc2SUoXEr11_04m8Sf1SYa1KPufcshz6mvWeyvJEUDjSYdr5642ekFbDMVuJAtfs2nNyY1zXg4i9d3aOIpicXw5Fp_fE87iW8Zsfk2CGcj0ArhL5BAHLenOmNoWlf-7a3CKzPq812I-JZ3vrRRfuFZ6fNx3U9Qrm-9bZ_tTA9AIqUYhEvBtTbkZ69NR09NuMK-eWYiRptFpeihcM0DmxfUgGxL9bQJQdfhds42k8jw3rilxKo"/>
+<div class="absolute inset-0 bg-stone-900/20 flex flex-col justify-end p-6">
+<span class="material-symbols-outlined text-primary text-3xl mb-2">palette</span>
+<h3 class="font-headline text-xl text-white">Art</h3>
+</div>
+</div>
+<div class="relative group overflow-hidden bg-surface-container-low rounded-lg shadow-sm">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Stack of leather-bound antique books with gold-embossed spines in a dim library setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuAZyTjPuENHJ5U85sRQaO4LmwWnR-ctak5fiC4bLQySqT28xtYZsEZploRUyEJO2AfKTwkgDd4KRT_CoIb0eEnRBwRLml2azC6S6Qf-oLitF0iCx0VOOx1cxRTtcexqR6uFcBkHaYMV_NszJNCWkftMEGRo-E16GRiJKZO_eryMZzS7ewFYDrB4i5AqX5A9mDznplcBFLfBuLDqLi9rhGFE-dciEyO5-mEwp3suxdqnSHxIETg5156_qzZEsXCqJVZfZqOK0pMBU"/>
+<div class="absolute inset-0 bg-stone-900/20 flex flex-col justify-end p-6">
+<span class="material-symbols-outlined text-primary text-3xl mb-2">auto_stories</span>
+<h3 class="font-headline text-xl text-white">Books</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Shop by Era (Horizontal Scroll Interaction) -->
+<section class="bg-surface-container-low py-24">
+<div class="max-w-7xl mx-auto px-6 md:px-12">
+<div class="text-center mb-16">
+<h2 class="font-headline text-4xl mb-4 text-on-surface">Timelines of Elegance</h2>
+<p class="font-body italic text-secondary text-lg">Journey through the defining periods of craftsmanship.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<button class="flex flex-col items-center p-8 bg-surface border border-transparent hover:border-primary/20 hover:bg-surface-container transition-all duration-500 group">
+<span class="font-label text-xs uppercase tracking-widest text-outline mb-4">1837 – 1901</span>
+<h4 class="font-headline text-2xl text-primary group-hover:italic transition-all">Victorian</h4>
+</button>
+<button class="flex flex-col items-center p-8 bg-surface border border-transparent hover:border-primary/20 hover:bg-surface-container transition-all duration-500 group">
+<span class="font-label text-xs uppercase tracking-widest text-outline mb-4">1920 – 1939</span>
+<h4 class="font-headline text-2xl text-primary group-hover:italic transition-all">Art Deco</h4>
+</button>
+<button class="flex flex-col items-center p-8 bg-surface border border-transparent hover:border-primary/20 hover:bg-surface-container transition-all duration-500 group">
+<span class="font-label text-xs uppercase tracking-widest text-outline mb-4">1901 – 1910</span>
+<h4 class="font-headline text-2xl text-primary group-hover:italic transition-all">Edwardian</h4>
+</button>
+<button class="flex flex-col items-center p-8 bg-surface border border-transparent hover:border-primary/20 hover:bg-surface-container transition-all duration-500 group">
+<span class="font-label text-xs uppercase tracking-widest text-outline mb-4">1714 – 1830</span>
+<h4 class="font-headline text-2xl text-primary group-hover:italic transition-all">Georgian</h4>
+</button>
+</div>
+</div>
+</section>
+<!-- Featured Items Grid (Museum Plinth Cards) -->
+<section class="max-w-7xl mx-auto px-6 md:px-12">
+<div class="flex justify-between items-center mb-16">
+<h2 class="font-headline text-4xl text-on-surface">Featured Acquisitions</h2>
+<a class="font-label text-xs uppercase tracking-widest text-primary border-b border-primary/30 pb-1" href="#">View All Collection</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<!-- Card 1 -->
+<div class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-sm mb-6 bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="Stunning 1920s Art Deco mantel clock in black marble and bronze finish" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZtvne4w1FpbWfxZfV1d4QgUjLuRKgwA_NqOsU1Lz7qtCLkm6yrnCaPspo6lv49j0CJTNd8UdvUiCCWRmbM1lHEwsoPo3FoTn-QPEkjaTUqY3P1XHCEtVK0pl6JaR2KvLnRl3rruad-R-munyjO9Js7zcsI-XtG8LMCrUSMYw9SL31te42TRUE7B8_bJRfD_OXeLU3xkC9BJwlDZZ2jllsEkGXUju1Z6DyV6p6V-kn0uYI_HeXJ1XxkVwRUd94HxvzAs0obf0DEP0"/>
+<div class="absolute bottom-4 left-4">
+<span class="bg-surface-bright/90 backdrop-blur-md px-3 py-1 font-label text-[10px] uppercase tracking-tighter text-on-surface">Circa 1925</span>
+</div>
+</div>
+<div class="px-2">
+<h3 class="font-headline text-2xl text-on-surface mb-2">Art Deco Bronze Clock</h3>
+<p class="font-body italic text-on-surface-variant mb-4">Fine marble casing with geometric bronze detailing.</p>
+<div class="flex justify-between items-center">
+<span class="font-label font-medium text-primary">£4,250</span>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-sm mb-6 bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="Regency style upholstered armchair with ornate gold-leaf wooden carvings" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHr2rHVosH5hIhCNMTGH8PXzJadGv2EmAkMg4TsJ4UxzWBxlfwdnWl-n_6q55d7KiWByDeTeZKIaLp2ZsRLvqU0hNZNY6EcFedSK5qQF_2j3Si55Ixr5MH0IJn68Th-pbLsxZiI4I1Zv3n_PZ6YcydcywMAfdRB1xjD_87cgQkAaclWde1_hEtmYzF0e198dMy-vOHHkRbPOYYfICcUf7BlUTpXl9jga9zyWRGJUy4GiWZ-r6xVbmhWQQB3C8TSYRIhJKSjrNi9oI"/>
+<div class="absolute bottom-4 left-4">
+<span class="bg-surface-bright/90 backdrop-blur-md px-3 py-1 font-label text-[10px] uppercase tracking-tighter text-on-surface">Regency Era</span>
+</div>
+</div>
+<div class="px-2">
+<h3 class="font-headline text-2xl text-on-surface mb-2">Gilded Regency Armchair</h3>
+<p class="font-body italic text-on-surface-variant mb-4">Original silk damask upholstery with leaf carvings.</p>
+<div class="flex justify-between items-center">
+<span class="font-label font-medium text-primary">£6,800</span>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-sm mb-6 bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="Collection of ornate 19th century silver snuff boxes with detailed relief engravings" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_S42Mc5g7_3xT9hDk-rtTL8WM8SgWS-5kw2twslneCeRSNd7sTC-sXBdd7PXt18kWVpxFZUyexyu8yLCruS9c_mzveT0dSa9dzDKN5HXQ1bT4TllXHJrB_3cq2ATWqXKTLXDzL1UZ3RITOYsvXQ0HlRf1za-DsIRUJL-2zCOHdcCfgW-Ge8-SrnGRFfQjR8aSN5ErQloGSGFBksFhtz7FjtfOSSFQZ2tMW7R4dJowu1pZ95GmhuA2UcCF39GP-KTwmwdfIkt9pR8"/>
+<div class="absolute bottom-4 left-4">
+<span class="bg-surface-bright/90 backdrop-blur-md px-3 py-1 font-label text-[10px] uppercase tracking-tighter text-on-surface">Victorian</span>
+</div>
+</div>
+<div class="px-2">
+<h3 class="font-headline text-2xl text-on-surface mb-2">Silver Snuff Box Set</h3>
+<p class="font-body italic text-on-surface-variant mb-4">Hallmarked sterling silver with repoussé landscape.</p>
+<div class="flex justify-between items-center">
+<span class="font-label font-medium text-primary">£1,200</span>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- About Storytelling Preview (Asymmetric) -->
+<section class="relative py-32 overflow-hidden">
+<div class="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="relative order-2 md:order-1">
+<div class="absolute -top-10 -left-10 w-48 h-48 border border-primary/20 -z-10"></div>
+<img class="w-full h-[500px] object-cover rounded-sm shadow-2xl" data-alt="Close-up of a conservator's hands carefully polishing an antique brass telescope with fine tools" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAaNaVOXAzQVxE_hWL9G0ay6YCeHrSTwCPGl0Slcersr0bcuvmiHpcJUp8-AwfdKuiCEgczvfKI8VGBiYCsSOo1otJ2udxpk6sbdUO61crDwvUhAlU1rgfbUMWiy6txaYzsekjQq-72KEKEx7W1GpQlilJQo_46WK2JUMM1Xx_2Qc9-jL8SMKxMS5zaAcCpNtN5UERBB5j-HxCXBBSYqjGfBXyHkbLuz5oPMLfXBNjCTnW0GZvbAYBAPe6VuiNNnQiICNJkBbdXoo"/>
+<div class="absolute -bottom-8 -right-8 bg-surface-container-highest p-8 max-w-xs hidden md:block">
+<p class="font-body text-sm italic leading-relaxed">"Every artifact carries the whisper of those who once held it. We are merely temporary custodians."</p>
+</div>
+</div>
+<div class="order-1 md:order-2 space-y-8">
+<span class="font-label text-xs uppercase tracking-widest text-primary">Our Philosophy</span>
+<h2 class="font-headline text-4xl md:text-6xl text-on-surface leading-tight">Curators of the <br/><span class="italic">Forgotten &amp; Fine</span></h2>
+<p class="font-body text-xl text-on-surface-variant leading-relaxed">
+                        At Mémoire Antique, we believe that an object's value lies not just in its age, but in the provenance it carries. For three generations, our family has traversed the globe to find pieces that transcend mere utility.
+                    </p>
+<p class="font-body text-lg text-on-surface-variant/80">
+                        From the geometric precision of Art Deco to the opulent flourishes of the Georgian era, each piece in our gallery is authenticated with academic rigor and passion.
+                    </p>
+<div class="pt-4">
+<a class="inline-flex items-center gap-4 group" href="#">
+<span class="font-label text-sm uppercase tracking-widest text-primary">Read our story</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-2 transition-transform">arrow_right_alt</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Recently Added (Horizontal List) -->
+<section class="max-w-7xl mx-auto px-6 md:px-12 mb-24">
+<h2 class="font-headline text-3xl mb-12 text-center italic">Recently Uncovered</h2>
+<div class="flex flex-col md:flex-row gap-8">
+<div class="flex-1 flex gap-6 items-center p-6 bg-surface hover:bg-white transition-colors duration-400 cursor-pointer">
+<img class="w-24 h-24 object-cover rounded-full" data-alt="Miniature hand-painted porcelain vase with gold trim" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7X1RLdac6kqxgHk60Zh5yMu0B-eltg_zZJNzenRUr7nggR9fVWGmoEULBQ4RqPdi8dkn5SgJ_Kl1a0QsB0OZpFq81_tYFW2xOQHJgvTjuKTRnzY6gTT2NCInCy2mxh5iSJATnAJ4sdwVYGIEiUJRf1zLrSF1dhl_CKUiGxWoiqopi6PglQRdWvegd_i5btzUhqIuXVGJUnwRnxEYp1_aTxt7J7zoIOQgenpeIRTqM-7qtZ-s8Y_oPi8btoCW4whIaMc5hkXyZ1W8"/>
+<div>
+<h4 class="font-headline text-xl">Lalique Crystal Vase</h4>
+<p class="font-label text-[10px] uppercase tracking-widest text-outline">Glassware • 1920</p>
+</div>
+</div>
+<div class="flex-1 flex gap-6 items-center p-6 bg-surface hover:bg-white transition-colors duration-400 cursor-pointer">
+<img class="w-24 h-24 object-cover rounded-full" data-alt="Antique copper kitchen pot with iron handle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3AvinYWNstTn_V-Ksaw2HZR52OHAYmx5d5Zz0wSKVfXNwADUGTTohhvFMQnjczlOBEa8DUtVoo2Qyu8kMbF8KfuQ0u-JY9HyQBqutvFlZvC7ao6ja7SKypC996-ATZhV7QxQNc3Weur6ugRST1gUllhomZNpjDkVzciDHO4aRl8-cfMkOOsgJLYO1ORO621SI8kLY0c_MAL1wLUzzFQ3SW4Jj1HTOfUrCqaH1MzVpVHMxgXBPk81FApVgD-4HChXZ30EIW2fQZ7I"/>
+<div>
+<h4 class="font-headline text-xl">Victorian Copper Set</h4>
+<p class="font-label text-[10px] uppercase tracking-widest text-outline">Kitchenware • 1885</p>
+</div>
+</div>
+<div class="flex-1 flex gap-6 items-center p-6 bg-surface hover:bg-white transition-colors duration-400 cursor-pointer">
+<img class="w-24 h-24 object-cover rounded-full" data-alt="Ornate brass key with complex bit patterns" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCk6KFdmgDZjbALN4gAtTS-CXZPVpUpsebODHYqNNDrXg19lKw60Qjvw52cP9QgJMYbj5L2THT4sJhwfsxvsIjJv3IeU403pSLF22nyTggxEFC9SF1pMUoKQEVcrVJT3uazx8AQJOMQF4EbfRrM9Z4ePxyAkQEnt_xDZ8xzeEW5BQBjMZ_2Wm5F0NB8R2w4sl3AT6Rt4nQdq0LIkQZdnOeP4uUUMWuNHZWOEi-7geXI4jrif7wwBnznqEP7Tbuk3h_rAC2WZX1N_Fg"/>
+<div>
+<h4 class="font-headline text-xl">Château Skeleton Keys</h4>
+<p class="font-label text-[10px] uppercase tracking-widest text-outline">Metalwork • 1750</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-stone-950 text-stone-300 w-full mt-24">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 px-12 py-16 max-w-7xl mx-auto">
+<div>
+<div class="text-xl font-serif text-amber-500 italic tracking-widest mb-6">Mémoire Antique</div>
+<p class="font-serif italic leading-relaxed text-stone-400 mb-6">
+                    A private gallery dedicated to the acquisition and preservation of fine historical artifacts. By appointment only.
+                </p>
+<div class="flex gap-4">
+<a class="text-stone-500 hover:text-amber-500 transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-stone-500 hover:text-amber-500 transition-colors" href="#"><span class="material-symbols-outlined">mail</span></a>
+<a class="text-stone-500 hover:text-amber-500 transition-colors" href="#"><span class="material-symbols-outlined">call</span></a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="font-label text-xs uppercase tracking-[0.2em] text-stone-100 mb-2">The Collection</h5>
+<a class="font-serif italic text-stone-400 hover:text-stone-100 transition-all duration-400" href="#">Provenance</a>
+<a class="font-serif italic text-stone-400 hover:text-stone-100 transition-all duration-400" href="#">Catalogue Raisonné</a>
+<a class="font-serif italic text-stone-400 hover:text-stone-100 transition-all duration-400" href="#">Request Appraisal</a>
+<a class="font-serif italic text-stone-400 hover:text-stone-100 transition-all duration-400" href="#">International Shipping</a>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="font-label text-xs uppercase tracking-[0.2em] text-stone-100 mb-2">Legal &amp; Privacy</h5>
+<a class="font-serif italic text-stone-400 hover:text-stone-100 transition-all duration-400" href="#">Privacy Policy</a>
+<a class="font-serif italic text-stone-400 hover:text-stone-100 transition-all duration-400" href="#">Terms of Acquisition</a>
+<a class="font-serif italic text-stone-400 hover:text-stone-100 transition-all duration-400" href="#">Returns &amp; Handling</a>
+<a class="font-serif italic text-stone-400 hover:text-stone-100 transition-all duration-400" href="#">Cookie Protocol</a>
+</div>
+</div>
+<div class="border-t border-stone-800 px-12 py-8 text-center">
+<p class="font-serif italic text-sm text-stone-500">
+                © 2024 Mémoire Antique. Curators of Timeless Heritage.
+            </p>
+</div>
+</footer>
+</body></html>
