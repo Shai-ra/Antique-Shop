@@ -42,13 +42,20 @@
             <p><%= item.getConditionNotes() == null ? "No condition notes recorded." : item.getConditionNotes() %></p>
         </div>
         <div class="inline-actions" style="margin-top:20px">
-            <form method="post" action="<%= request.getContextPath() %>/cart/add">
+            <form method="post" action="<%= request.getContextPath() %>/cart/add" class="inline-actions" style="gap:10px">
                 <input type="hidden" name="itemId" value="<%= item.getItemId() %>">
-                <button class="btn primary" type="submit" <%= item.getStockQty() < 1 ? "disabled" : "" %>><%= item.getStockQty() < 1 ? "Out of Stock" : "Add to Cart" %></button>
+                <div class="qty-selector" style="display:flex; border:1px solid var(--tan-light); border-radius:4px; overflow:hidden; background:white">
+                    <button type="button" class="btn ghost" style="padding:10px 15px; border:none; border-right:1px solid var(--tan-light)" onclick="this.nextElementSibling.stepDown()">-</button>
+                    <input type="number" name="quantity" value="1" min="1" max="<%= item.getStockQty() %>" style="width:50px; text-align:center; border:none; font-family:inherit; font-size:16px; -moz-appearance: textfield">
+                    <button type="button" class="btn ghost" style="padding:10px 15px; border:none; border-left:1px solid var(--tan-light)" onclick="this.previousElementSibling.stepUp()">+</button>
+                </div>
+                <button class="btn primary" type="submit" <%= item.getStockQty() < 1 ? "disabled" : "" %> style="padding:10px 30px">
+                    <%= item.getStockQty() < 1 ? "Out of Stock" : "ADD TO CART" %>
+                </button>
             </form>
             <form method="post" action="<%= request.getContextPath() %>/<%= Boolean.TRUE.equals(inWishlist) ? "wishlist/remove" : "wishlist/add" %>">
                 <input type="hidden" name="itemId" value="<%= item.getItemId() %>">
-                <button class="btn ghost" type="submit"><%= Boolean.TRUE.equals(inWishlist) ? "Remove Wishlist" : "Add Wishlist" %></button>
+                <button class="btn ghost" type="submit" style="padding:10px 20px"><%= Boolean.TRUE.equals(inWishlist) ? "Remove Wishlist" : "Add Wishlist" %></button>
             </form>
         </div>
     </article>

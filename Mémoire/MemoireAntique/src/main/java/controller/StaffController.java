@@ -64,6 +64,12 @@ public class StaffController extends HttpServlet {
                 request.setAttribute("orders", orderDAO.getAllOrders(request.getParameter("status"), 100, 0));
                 request.setAttribute("status", request.getParameter("status"));
                 request.getRequestDispatcher("/WEB-INF/views/staff/orders.jsp").forward(request, response);
+            } else if ("/delete-image".equals(path)) {
+                int imageId = ValidationUtil.parseInt(request.getParameter("imageId"), 0);
+                int itemId = ValidationUtil.parseInt(request.getParameter("itemId"), 0);
+                itemImageDAO.deleteImage(imageId);
+                RequestUtil.flash(request, "success", "Image removed.");
+                response.sendRedirect(request.getContextPath() + "/staff/edit-item?id=" + itemId);
             } else {
                 response.sendRedirect(request.getContextPath() + "/staff/dashboard");
             }
@@ -80,6 +86,9 @@ public class StaffController extends HttpServlet {
             if ("/add-item".equals(path)) {
                 User user = RequestUtil.currentUser(request);
                 Item item = readItem(request);
+                if (!ValidationUtil.isNotEmpty(item.getName()) || item.getPrice() <= 0) {
+                    throw new Exception("Item Name and valid Price are required.");
+                }
                 item.setAddedBy(user.getUserId());
                 int itemId = itemService.saveNewItem(item);
                 saveImages(request, itemId);
@@ -88,6 +97,9 @@ public class StaffController extends HttpServlet {
             } else if ("/edit-item".equals(path)) {
                 Item item = readItem(request);
                 item.setItemId(ValidationUtil.parseInt(request.getParameter("itemId"), 0));
+                if (!ValidationUtil.isNotEmpty(item.getName()) || item.getPrice() <= 0) {
+                    throw new Exception("Item Name and valid Price are required.");
+                }
                 itemService.updateItem(item);
                 saveImages(request, item.getItemId());
                 RequestUtil.flash(request, "success", "Inventory item updated.");

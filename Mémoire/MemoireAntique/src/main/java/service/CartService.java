@@ -15,18 +15,25 @@ public class CartService {
     private final ItemDAO itemDAO = new ItemDAO();
     private final DiscountDAO discountDAO = new DiscountDAO();
 
-    public void addToCart(int userId, int itemId) throws Exception {
+    public void addToCart(int userId, int itemId, int quantity) throws Exception {
         Item item = itemDAO.getItemById(itemId);
         if (item == null || !item.isActive() || item.getStockQty() < 1) {
             throw new Exception("Item is not available.");
         }
         int cartId = cartDAO.getOrCreateCart(userId);
+        int currentInCart = 0;
         for (CartItem cartItem : cartDAO.getCartItems(userId)) {
-            if (cartItem.getItemId() == itemId && cartItem.getQuantity() >= item.getStockQty()) {
-                throw new Exception("Quantity exceeds available stock.");
+            if (cartItem.getItemId() == itemId) {
+                currentInCart = cartItem.getQuantity();
+                break;
             }
         }
-        cartDAO.addToCart(cartId, itemId, item.getPrice());
+        if (currentInCart + quantity > item.getStockQty()) {
+            throw new Exception("Insufficient stock available");
+        }
+        for (int i = 0; i < quantity; i++) {
+            cartDAO.addToCart(cartId, itemId, item.getPrice());
+        }
     }
 
     public void removeFromCart(int userId, int itemId) throws Exception {
@@ -40,7 +47,7 @@ public class CartService {
         }
         Item item = itemDAO.getItemById(itemId);
         if (item == null || quantity > item.getStockQty()) {
-            throw new Exception("Quantity exceeds available stock.");
+            throw new Exception("Insufficient stock available");
         }
         int cartId = cartDAO.getOrCreateCart(userId);
         cartDAO.updateQuantity(cartId, itemId, quantity);

@@ -51,6 +51,9 @@ public class CustomerController extends HttpServlet {
             } else if ("/wishlist".equals(path)) {
                 request.setAttribute("wishlist", wishlistDAO.getWishlistByUser(user.getUserId()));
                 request.getRequestDispatcher("/WEB-INF/views/customer/wishlist.jsp").forward(request, response);
+            } else if ("/penalties".equals(path)) {
+                request.setAttribute("penalties", penaltyDAO.getPenaltiesByUser(user.getUserId()));
+                request.getRequestDispatcher("/WEB-INF/views/customer/penalties.jsp").forward(request, response);
             } else if ("/profile".equals(path)) {
                 request.setAttribute("profile", userDAO.getUserById(user.getUserId()));
                 request.getRequestDispatcher("/WEB-INF/views/customer/profile.jsp").forward(request, response);
@@ -84,6 +87,11 @@ public class CustomerController extends HttpServlet {
                         request.getParameter("password"), request.getParameter("confirm"));
                 RequestUtil.flash(request, "success", "Password changed.");
                 response.sendRedirect(request.getContextPath() + "/customer/profile");
+            } else if ("/pay-penalty".equals(path)) {
+                int penaltyId = ValidationUtil.parseInt(request.getParameter("penaltyId"), 0);
+                penaltyDAO.updateStatus(penaltyId, "paid");
+                RequestUtil.flash(request, "success", "Penalty paid successfully.");
+                response.sendRedirect(request.getContextPath() + "/customer/dashboard");
             } else {
                 response.sendRedirect(request.getContextPath() + "/customer/dashboard");
             }

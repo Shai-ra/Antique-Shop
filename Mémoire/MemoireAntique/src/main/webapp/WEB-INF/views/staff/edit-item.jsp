@@ -30,6 +30,25 @@
         <div class="full"><label>Description</label><textarea name="description"><%= item.getDescription() == null ? "" : item.getDescription() %></textarea></div>
         <div class="full"><label>Provenance</label><textarea name="provenance"><%= item.getProvenance() == null ? "" : item.getProvenance() %></textarea></div>
         <div class="full"><label>Condition Notes</label><textarea name="conditionNotes"><%= item.getConditionNotes() == null ? "" : item.getConditionNotes() %></textarea></div>
+        
+        <div class="full">
+            <label>Current Images</label>
+            <div class="inline-actions" style="gap:16px; margin-top:8px">
+                <% if (item.getImages() != null && !item.getImages().isEmpty()) { %>
+                    <% for (model.ItemImage img : item.getImages()) { %>
+                        <div class="stat-card" style="padding:8px; width:120px; text-align:center">
+                            <img src="<%= img.getImageUrl() %>" style="width:100px; height:100px; object-fit:cover; border-radius:4px; margin-bottom:8px">
+                            <a class="btn danger small" style="padding:4px 8px; font-size:11px" 
+                               href="<%= request.getContextPath() %>/staff/delete-image?imageId=<%= img.getImageId() %>&itemId=<%= item.getItemId() %>"
+                               data-confirm="Delete this image permanently?">Delete</a>
+                        </div>
+                    <% } %>
+                <% } else { %>
+                    <p class="meta">No images uploaded yet.</p>
+                <% } %>
+            </div>
+        </div>
+
         <div class="full"><label>Add External Image URL</label><input name="imageUrl" placeholder="https://..."></div>
         <div class="full"><label>Add Image Upload</label><input type="file" name="image1" class="img-upload" data-preview="preview" accept=".jpg,.jpeg,.png,.webp"><div id="preview" class="inline-actions"></div></div>
         <div><label><input type="checkbox" name="featured" <%= item.isFeatured() ? "checked" : "" %>> Featured item</label></div>

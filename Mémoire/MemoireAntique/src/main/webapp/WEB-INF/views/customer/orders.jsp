@@ -23,5 +23,8 @@
         <% }} %>
         </tbody>
     </table>
+    <div class="inline-actions" style="margin-top:24px">
+        <a class="btn ghost" href="<%= request.getContextPath() %>/customer/dashboard">Back to Dashboard</a>
+    </div>
 </section>
 <%@ include file="/WEB-INF/views/common/footer.jsp" %>

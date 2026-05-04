@@ -18,7 +18,7 @@
     <title><%= request.getAttribute("pageTitle") == null ? "Mémoire Antique" : request.getAttribute("pageTitle") + " | Mémoire Antique" %></title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Newsreader:ital,wght@0,400;0,600;1,400&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Newsreader:ital,wght@0,400;0,600;1,400&family=Work+Sans:wght@400;500;600&family=Great+Vibes&family=Bodoni+Moda:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="<%= ctx %>/assets/css/style.css">
     <script>const CTX = '<%= ctx %>';</script>
     <script defer src="<%= ctx %>/assets/js/main.js"></script>
@@ -26,7 +26,7 @@
 <body>
 <header class="site-header">
     <a class="brand" href="<%= ctx %>/home">
-        <span class="brand-mark">MA</span>
+        <img src="<%= ctx %>/assets/images/logo_user.png" alt="Mémoire Antique Logo" class="navbar-logo">
         <span>
             <strong>Mémoire Antique</strong>
             <small>Curators of Timeless Heritage</small>

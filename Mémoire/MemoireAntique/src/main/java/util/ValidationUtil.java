@@ -9,7 +9,7 @@ public final class ValidationUtil {
     }
 
     public static boolean isValidName(String value) {
-        return value != null && value.trim().matches("^[A-Za-zÃ€-Ã–Ã˜-Ã¶Ã¸-Ã¿ .'-]{2,100}$");
+        return value != null && value.trim().matches("^[\\p{L} .'-]{2,100}$");
     }
 
     public static boolean isValidEmail(String value) {

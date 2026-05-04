@@ -29,7 +29,8 @@ public class CartController extends HttpServlet {
             String action = RequestUtil.path(request);
             int itemId = ValidationUtil.parseInt(request.getParameter("itemId"), 0);
             if ("/add".equals(action)) {
-                cartService.addToCart(user.getUserId(), itemId);
+                int quantity = ValidationUtil.parseInt(request.getParameter("quantity"), 1);
+                cartService.addToCart(user.getUserId(), itemId, quantity);
                 request.getSession().setAttribute("cartCount", cartDAO.getCartItemCount(user.getUserId()));
                 RequestUtil.flash(request, "success", "Item added to cart.");
                 response.sendRedirect(request.getHeader("Referer") == null ? request.getContextPath() + "/shop" : request.getHeader("Referer"));
